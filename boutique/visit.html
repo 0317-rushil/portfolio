@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Visit — Saira Boutique</title>
+<meta name="description" content="Visit Saira boutique in Jubilee Hills, Hyderabad, or book a fitting." />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../base.css">
+<style>:root{--bg:#f6f1ea;--paper:#fbf7f1;--ink:#2a2230;--muted:#8b8193;--primary:#4b2a43;--primary-d:#371e31;--accent:#c3a053;--accent-d:#a9873d;--line:#e9dfd3;--font-display:"Cormorant Garamond",Georgia,serif;--font-body:"Jost",system-ui,sans-serif;--btn-fg:#f7f0e6;--ov1:rgba(55,30,49,.72);--ov2:rgba(169,135,61,.72);--tint:rgba(75,42,67,.08);--head-bg:rgba(246,241,234,.9)}.brand{letter-spacing:.14em}</style>
+</head>
+<body data-maps="Saira Designer Boutique Jubilee Hills Hyderabad">
+<header><div class="wrap nav">
+  <a class="brand" href="index.html">SAIRA</a>
+  <ul><li><a href="index.html">Home</a></li><li><a href="collections.html">Collections</a></li><li><a href="atelier.html">Atelier</a></li><li><a href="visit.html" class="active">Visit</a></li></ul>
+  <a href="#" data-book class="btn">Book a fitting</a>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+<div class="mobile-menu" id="mobileMenu"><button class="close" id="closeMenu">×</button><a href="index.html">Home</a><a href="collections.html">Collections</a><a href="atelier.html">Atelier</a><a href="visit.html">Visit</a></div>
+
+<main>
+  <section class="page-hero"><div class="bg"><img src="images/p10.jpg" alt=""></div>
+    <div class="wrap in"><span class="eyebrow">Come see us</span><h1>Visit &amp; Book</h1><p>Find us in Jubilee Hills, or request a fitting below and we'll confirm a time.</p><div class="crumbs"><a href="index.html">Home</a> · Visit</div></div>
+  </section>
+
+  <section class="pad wrap"><div class="visit-grid">
+    <div>
+      <div class="section-head"><span class="eyebrow">Opening hours</span><h2>When we're open</h2></div>
+      <ul class="hours-list"><li><b>Tuesday – Saturday</b><span>11:00 AM – 8:00 PM</span></li><li><b>Sunday</b><span>12:00 PM – 6:00 PM</span></li><li><b>Monday</b><span>By appointment</span></li></ul>
+      <div class="visit-card" style="margin-top:24px"><h3>Find the boutique</h3><p>Shop No. 12, Jubilee Hills, Hyderabad.</p><a href="#" class="btn">Get directions</a><div class="map"></div></div>
+    </div>
+    <div class="visit-card">
+      <div id="resForm">
+        <div class="section-head" style="margin-bottom:8px"><span class="eyebrow">Appointments</span><h2 style="margin:8px 0">Book a fitting</h2></div>
+        <p style="color:var(--muted);margin-bottom:18px">Tell us the occasion and we'll set aside time with a stylist.</p>
+        <div class="form-field"><label>Name</label><input placeholder="Your name"></div>
+        <div class="form-field"><label>Phone / WhatsApp</label><input placeholder="Your number"></div>
+        <div class="form-field"><label>Occasion &amp; preferred date</label><textarea placeholder="e.g. bridal consultation, next Saturday"></textarea></div>
+        <button class="btn alt" style="width:100%" id="resSend">Request appointment</button>
+      </div>
+      <div id="resOk" style="display:none;text-align:center;padding:30px 0"><div style="font-size:3rem;color:var(--primary)">✓</div><h2 style="margin:8px 0">Request received!</h2><p style="color:var(--muted)">Thanks — we'll confirm your fitting shortly.</p></div>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="wrap"><div class="foot-grid">
+  <div><a class="brand" href="index.html" style="font-size:1.4rem">SAIRA</a><p style="margin-top:12px;max-width:32ch">A designer boutique for pieces made by hand and meant to last.</p></div>
+  <div><h4>Explore</h4><a href="index.html">Home</a><a href="collections.html">Collections</a><a href="atelier.html">Atelier</a><a href="visit.html">Visit</a></div>
+  <div><h4>Visit</h4><p>Jubilee Hills, Hyderabad</p><p>Open 11am – 8pm, Tue–Sun</p><a href="#">Get directions</a></div>
+  <div><h4>Contact</h4><a href="#">hello@saira.studio</a><a href="#">+91 00000 00000</a><a href="#">Instagram</a></div>
+</div><div class="foot-bottom"><span>© 2026 Saira Designer Boutique.</span><span>Sample site for demonstration.</span></div></div></footer>
+<script src="../enhance.js?v=4"></script>
+<script>(function(){var b=document.getElementById('resSend');if(b)b.addEventListener('click',function(){document.getElementById('resForm').style.display='none';document.getElementById('resOk').style.display='';});})();</script>
+</body>
+</html>

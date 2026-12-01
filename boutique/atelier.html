@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Atelier — Saira Boutique</title>
+<meta name="description" content="Inside the Saira atelier — how each piece is made by hand." />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../base.css">
+<style>:root{--bg:#f6f1ea;--paper:#fbf7f1;--ink:#2a2230;--muted:#8b8193;--primary:#4b2a43;--primary-d:#371e31;--accent:#c3a053;--accent-d:#a9873d;--line:#e9dfd3;--font-display:"Cormorant Garamond",Georgia,serif;--font-body:"Jost",system-ui,sans-serif;--btn-fg:#f7f0e6;--ov1:rgba(55,30,49,.72);--ov2:rgba(169,135,61,.72);--tint:rgba(75,42,67,.08);--head-bg:rgba(246,241,234,.9)}.brand{letter-spacing:.14em}</style>
+</head>
+<body data-maps="Saira Designer Boutique Jubilee Hills Hyderabad">
+<header><div class="wrap nav">
+  <a class="brand" href="index.html">SAIRA</a>
+  <ul><li><a href="index.html">Home</a></li><li><a href="collections.html">Collections</a></li><li><a href="atelier.html" class="active">Atelier</a></li><li><a href="visit.html">Visit</a></li></ul>
+  <a href="#" data-book class="btn">Book a fitting</a>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+<div class="mobile-menu" id="mobileMenu"><button class="close" id="closeMenu">×</button><a href="index.html">Home</a><a href="collections.html">Collections</a><a href="atelier.html">Atelier</a><a href="visit.html">Visit</a></div>
+
+<main>
+  <section class="page-hero"><div class="bg"><img src="images/p3.jpg" alt=""></div>
+    <div class="wrap in"><span class="eyebrow">Our story</span><h1>The Atelier</h1><p>Made by hand, fitted to you — the Saira way, since 2021.</p><div class="crumbs"><a href="index.html">Home</a> · Atelier</div></div>
+  </section>
+
+  <section class="pad wrap"><div class="split">
+    <div class="art"><img src="images/p9.jpg" alt=""></div>
+    <div class="section-head"><span class="eyebrow">Since 2021</span><h2>A sketch, a length of cloth, and care.</h2>
+      <p>Saira began with a single sewing table and a belief that clothes should be made to last and made to fit. We don't chase fast trends — we make considered pieces, by hand, in small numbers.</p>
+      <p style="margin-top:12px">Our tailors have decades of experience between them, and every garment passes through their hands before it reaches yours.</p>
+    </div>
+  </div></section>
+
+  <section class="pad wrap" style="padding-top:0">
+    <div class="section-head center"><span class="eyebrow">How it works</span><h2>From idea to wardrobe</h2></div>
+    <div class="feat-grid">
+      <div class="feat"><div class="ic">1</div><h3>Consultation</h3><p>We talk occasion, fabric and fit, and sketch ideas together over tea.</p></div>
+      <div class="feat"><div class="ic">2</div><h3>Craft &amp; fittings</h3><p>Your piece is cut, draped and refined across one or two careful sittings.</p></div>
+      <div class="feat"><div class="ic">3</div><h3>Finishing</h3><p>Hand-finished details, pressed and packaged — ready to wear and keep.</p></div>
+    </div>
+  </section>
+
+  <section class="pad wrap" style="padding-top:0">
+    <div class="section-head center"><span class="eyebrow">In the studio</span><h2>Detail, up close</h2></div>
+    <div class="gallery">
+      <div class="tile"><img src="images/p4.jpg" alt=""></div><div class="tile"><img src="images/p7.jpg" alt=""></div>
+      <div class="tile"><img src="images/p6.jpg" alt=""></div><div class="tile"><img src="images/p1.jpg" alt=""></div>
+    </div>
+  </section>
+
+  <section class="pad wrap" style="padding-top:0"><div class="banner"><div class="bg"><img src="images/p2.jpg" alt=""></div>
+    <div class="inner"><h2>Commission a piece</h2><p>Have something in mind? Let's make it — book a consultation to begin.</p><a href="#" data-book class="btn">Book a consultation</a></div>
+  </div></section>
+</main>
+
+<footer><div class="wrap"><div class="foot-grid">
+  <div><a class="brand" href="index.html" style="font-size:1.4rem">SAIRA</a><p style="margin-top:12px;max-width:32ch">A designer boutique for pieces made by hand and meant to last.</p></div>
+  <div><h4>Explore</h4><a href="index.html">Home</a><a href="collections.html">Collections</a><a href="atelier.html">Atelier</a><a href="visit.html">Visit</a></div>
+  <div><h4>Visit</h4><p>Jubilee Hills, Hyderabad</p><p>Open 11am – 8pm, Tue–Sun</p><a href="#">Get directions</a></div>
+  <div><h4>Contact</h4><a href="#">hello@saira.studio</a><a href="#">+91 00000 00000</a><a href="#">Instagram</a></div>
+</div><div class="foot-bottom"><span>© 2026 Saira Designer Boutique.</span><span>Sample site for demonstration.</span></div></div></footer>
+<div class="lightbox" id="lightbox"><button class="x" id="lbClose">×</button><img id="lbImg" src="" alt=""></div>
+<script src="../enhance.js?v=4"></script>
+<script>(function(){var lb=document.getElementById('lightbox'),im=document.getElementById('lbImg');document.querySelectorAll('.tile img').forEach(function(g){g.parentElement.addEventListener('click',function(){im.src=g.src;lb.classList.add('open');});});function c(){lb.classList.remove('open');}document.getElementById('lbClose').onclick=c;lb.onclick=function(e){if(e.target===lb)c();};document.addEventListener('keydown',function(e){if(e.key==='Escape')c();});})();</script>
+</body>
+</html>

@@ -1,145 +1,73 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Saira — Designer Boutique</title>
-<meta name="description" content="Saira is a designer boutique — handcrafted silhouettes, curated fabrics, and bespoke tailoring." />
+<meta name="description" content="Saira is a designer boutique — handcrafted silhouettes, curated fabrics, bespoke tailoring." />
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{--ivory:#faf7f2;--paper:#fffdf9;--ink:#26221e;--muted:#8a8178;--gold:#b08d57;--gold-d:#977744;--line:#ece4d8;--shadow:0 18px 50px rgba(38,34,30,.1);--r:14px}
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:"Jost",system-ui,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.7;font-weight:300;-webkit-font-smoothing:antialiased}
-  img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
-  .display{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.08}
-  .wrap{width:min(1140px,92%);margin-inline:auto}
-  .eyebrow{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:500}
-  .btn{display:inline-block;background:var(--ink);color:var(--ivory);padding:14px 30px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;border:none;cursor:pointer;transition:.2s}
-  .btn:hover{background:var(--gold)}
-  .btn.outline{background:transparent;color:var(--ink);border:1px solid var(--ink)}
-  .btn.outline:hover{background:var(--ink);color:var(--ivory)}
-  header{position:sticky;top:0;z-index:50;background:rgba(250,247,242,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
-  .brand{font-family:"Cormorant Garamond",serif;font-size:1.9rem;font-weight:600;letter-spacing:.14em}
-  .nav ul{display:flex;gap:34px;list-style:none;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase}
-  .nav ul a{color:var(--muted)}.nav ul a:hover{color:var(--ink)}
-  @media(max-width:780px){.nav ul{display:none}}
-  .hero{display:grid;grid-template-columns:1fr 1fr;min-height:84vh}
-  .hero .txt{display:flex;flex-direction:column;justify-content:center;padding:60px 6% 60px 0}
-  .hero h1{font-size:clamp(3rem,6vw,5.2rem);margin:20px 0 22px}
-  .hero p{color:var(--muted);max-width:40ch;margin-bottom:34px;font-size:1.05rem}
-  .hero .img{position:relative}.hero .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  @media(max-width:860px){.hero{grid-template-columns:1fr}.hero .img{height:60vh;position:relative;order:-1}.hero .txt{padding:46px 0}}
-  .marquee{background:var(--ink);color:var(--ivory);text-align:center;padding:16px;font-family:"Cormorant Garamond",serif;font-size:1.3rem;letter-spacing:.08em}
-  .marquee span{margin:0 18px;color:var(--gold)}
-  section.pad{padding:96px 0}
-  .head{text-align:center;max-width:52ch;margin:0 auto 10px}
-  .head h2{font-size:clamp(2rem,4vw,3rem);margin:12px 0}.head p{color:var(--muted)}
-  .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:44px}
-  .col{text-align:center;padding:10px}
-  .col .n{font-family:"Cormorant Garamond",serif;font-size:2.4rem;color:var(--gold)}
-  .col h3{font-family:"Cormorant Garamond",serif;font-size:1.5rem;font-weight:600;margin:6px 0 8px}
-  .col p{color:var(--muted);font-size:.95rem}
-  @media(max-width:780px){.cols{grid-template-columns:1fr;gap:22px}}
-  .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-  .split img{border-radius:var(--r);box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;width:100%}
-  .split h2{font-size:clamp(1.9rem,3.5vw,2.8rem);margin-bottom:18px}
-  .split p{color:var(--muted);margin-bottom:14px}
-  @media(max-width:780px){.split{grid-template-columns:1fr;gap:30px}}
-  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
-  .gallery .t{overflow:hidden;border-radius:10px;aspect-ratio:3/4}
-  .gallery img{width:100%;height:100%;object-fit:cover;transition:.5s}.gallery .t:hover img{transform:scale(1.06)}
-  .gallery .tall{grid-row:span 2;aspect-ratio:3/8}
-  @media(max-width:780px){.gallery{grid-template-columns:1fr 1fr}.gallery .tall{grid-row:auto;aspect-ratio:3/4}}
-  .cta{position:relative;overflow:hidden;border-radius:var(--r);padding:92px 32px;text-align:center}
-  .cta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  .cta::after{content:"";position:absolute;inset:0;background:rgba(38,34,30,.55)}
-  .cta .in{position:relative;z-index:1;color:var(--ivory)}
-  .cta h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:14px}.cta p{opacity:.9;max-width:42ch;margin:0 auto 28px}
-  .cta .btn{background:var(--ivory);color:var(--ink)}.cta .btn:hover{background:var(--gold);color:var(--ivory)}
-  footer{background:var(--ink);color:#c9c0b4;padding:56px 0 28px;margin-top:0}
-  .fg{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:34px}
-  footer .brand{color:#fff}footer h4{color:#fff;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px}
-  footer a,footer p{display:block;color:#b2a899;margin-bottom:8px;font-size:.95rem}footer a:hover{color:var(--gold)}
-  .fb{border-top:1px solid #3a352f;margin-top:34px;padding-top:20px;font-size:.82rem;color:#7d7468;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-  @media(max-width:780px){.fg{grid-template-columns:1fr;gap:24px}}
-</style>
+<link rel="stylesheet" href="../base.css">
+<style>:root{--bg:#f6f1ea;--paper:#fbf7f1;--ink:#2a2230;--muted:#8b8193;--primary:#4b2a43;--primary-d:#371e31;--accent:#c3a053;--accent-d:#a9873d;--line:#e9dfd3;--font-display:"Cormorant Garamond",Georgia,serif;--font-body:"Jost",system-ui,sans-serif;--btn-fg:#f7f0e6;--ov1:rgba(55,30,49,.72);--ov2:rgba(169,135,61,.72);--tint:rgba(75,42,67,.08);--head-bg:rgba(246,241,234,.9)}
+.brand{letter-spacing:.14em}</style>
 </head>
 <body data-maps="Saira Designer Boutique Jubilee Hills Hyderabad">
 <header><div class="wrap nav">
-  <div class="brand">SAIRA</div>
-  <ul><li><a href="#collections">Collections</a></li><li><a href="#atelier">Atelier</a></li><li><a href="#gallery">Lookbook</a></li><li><a href="#visit">Visit</a></li></ul>
-  <a href="#visit" class="btn">Book a fitting</a>
+  <a class="brand" href="index.html">SAIRA</a>
+  <ul><li><a href="index.html" class="active">Home</a></li><li><a href="collections.html">Collections</a></li><li><a href="atelier.html">Atelier</a></li><li><a href="visit.html">Visit</a></li></ul>
+  <a href="#" data-book class="btn">Book a fitting</a>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
 </div></header>
+<div class="mobile-menu" id="mobileMenu"><button class="close" id="closeMenu">×</button><a href="index.html">Home</a><a href="collections.html">Collections</a><a href="atelier.html">Atelier</a><a href="visit.html">Visit</a></div>
+
 <main>
-  <section class="hero wrap" style="width:min(1300px,100%)">
-    <div class="txt" style="padding-left:max(4%,calc((100% - 1140px)/2))">
-      <span class="eyebrow">Designer Boutique · Est. 2021</span>
-      <h1 class="display">Dressed in<br>quiet luxury.</h1>
-      <p>Handcrafted silhouettes, curated fabrics, and bespoke tailoring — made to be worn, remembered, and kept.</p>
-      <div style="display:flex;gap:14px;flex-wrap:wrap"><a href="#gallery" class="btn">View lookbook</a><a href="#atelier" class="btn outline">Our atelier</a></div>
+  <section class="hero"><div class="wrap hero-grid">
+    <div><span class="eyebrow">Designer Boutique · Est. 2021</span><h1>Dressed in quiet luxury.</h1>
+      <p class="lead">Handcrafted silhouettes, curated fabrics, and bespoke tailoring — made to be worn, remembered, and kept.</p>
+      <div class="hero-cta"><a href="collections.html" class="btn">View collections</a><a href="atelier.html" class="ghostlink">Our atelier →</a></div>
     </div>
-    <div class="img"><img src="images/p2.jpg" alt="Boutique fashion"></div>
-  </section>
-  <div class="marquee display">Bespoke Tailoring <span>✦</span> Bridal Couture <span>✦</span> Resort Edits <span>✦</span> Ready-to-Wear</div>
+    <div class="hero-art"><img src="images/p2.jpg" alt="Boutique fashion"><div class="hero-badge">By appointment<small>Walk-ins welcome</small></div></div>
+  </div></section>
 
-  <section class="pad wrap" id="collections">
-    <div class="head"><span class="eyebrow">What we make</span><h2 class="display">Collections for every occasion</h2><p>From everyday elegance to once-in-a-lifetime moments.</p></div>
-    <div class="cols">
-      <div class="col"><div class="n">I</div><h3>Ready-to-Wear</h3><p>Curated everyday pieces in breathable, beautiful fabrics.</p></div>
-      <div class="col"><div class="n">II</div><h3>Bridal & Couture</h3><p>Bespoke lehengas and gowns, fitted to you over careful sittings.</p></div>
-      <div class="col"><div class="n">III</div><h3>Resort & Festive</h3><p>Statement edits for the season's celebrations and getaways.</p></div>
-    </div>
-  </section>
+  <div class="strip"><div class="wrap"><div><span class="dot"></span> Bespoke tailoring</div><div><span class="dot"></span> Bridal couture</div><div><span class="dot"></span> Resort &amp; festive</div><div><span class="dot"></span> Ready-to-wear</div></div></div>
 
-  <section class="pad wrap" id="atelier" style="padding-top:0">
-    <div class="split">
-      <img src="images/p3.jpg" alt="Atelier">
-      <div>
-        <span class="eyebrow">The atelier</span>
-        <h2 class="display">Made by hand, fitted to you.</h2>
-        <p>Every Saira piece begins as a sketch and a length of cloth. Our in-house tailors cut, drape and finish each garment by hand — no mass production, no two quite alike.</p>
-        <p>Come in for a consultation and we'll build something around your measurements, your occasion, and the way you like to feel in your clothes.</p>
-        <a href="#visit" class="btn" style="margin-top:14px">Book a consultation</a>
-      </div>
+  <section class="pad wrap">
+    <div class="section-head center"><span class="eyebrow">What we make</span><h2>Collections for every occasion</h2><p>From everyday elegance to once-in-a-lifetime moments.</p></div>
+    <div class="feat-grid">
+      <div class="feat"><div class="ic">✦</div><h3>Ready-to-Wear</h3><p>Curated everyday pieces in breathable, beautiful fabrics.</p></div>
+      <div class="feat"><div class="ic">✦</div><h3>Bridal &amp; Couture</h3><p>Bespoke lehengas and gowns, fitted over careful sittings.</p></div>
+      <div class="feat"><div class="ic">✦</div><h3>Resort &amp; Festive</h3><p>Statement edits for the season's celebrations.</p></div>
     </div>
   </section>
 
-  <section class="pad wrap" id="gallery">
-    <div class="head"><span class="eyebrow">Lookbook</span><h2 class="display">This season's edit</h2></div>
+  <section class="pad wrap" style="padding-top:0"><div class="split">
+    <div class="art"><img src="images/p3.jpg" alt="Atelier"></div>
+    <div class="section-head"><span class="eyebrow">The atelier</span><h2>Made by hand, fitted to you.</h2>
+      <p>Every Saira piece begins as a sketch and a length of cloth. Our in-house tailors cut, drape and finish each garment by hand — no mass production, no two quite alike.</p>
+      <a href="atelier.html" class="btn" style="margin-top:16px">Inside the atelier</a>
+    </div>
+  </div></section>
+
+  <section class="pad wrap" style="padding-top:0">
+    <div class="section-head center"><span class="eyebrow">Lookbook</span><h2>This season's edit</h2></div>
     <div class="gallery">
-      <div class="t tall"><img src="images/p5.jpg" alt=""></div>
-      <div class="t"><img src="images/p1.jpg" alt=""></div>
-      <div class="t"><img src="images/p4.jpg" alt=""></div>
-      <div class="t"><img src="images/p6.jpg" alt=""></div>
-      <div class="t"><img src="images/p7.jpg" alt=""></div>
-      <div class="t tall"><img src="images/p8.jpg" alt=""></div>
-      <div class="t"><img src="images/p9.jpg" alt=""></div>
+      <div class="tile tall"><img src="images/p5.jpg" alt=""></div><div class="tile"><img src="images/p1.jpg" alt=""></div>
+      <div class="tile"><img src="images/p4.jpg" alt=""></div><div class="tile"><img src="images/p6.jpg" alt=""></div>
+      <div class="tile"><img src="images/p7.jpg" alt=""></div>
     </div>
+    <div style="text-align:center;margin-top:28px"><a href="collections.html" class="btn ghost">See all collections</a></div>
   </section>
 
-  <section class="pad wrap" id="visit">
-    <div class="cta">
-      <img src="images/p10.jpg" alt="">
-      <div class="in">
-        <span class="eyebrow" style="color:#e8d9bf">Visit us</span>
-        <h2 class="display">Your fitting awaits</h2>
-        <p>Walk in or book ahead — we'll set aside time, a mirror, and a glass of something nice.</p>
-        <a href="#" class="btn">Book a fitting</a>
-      </div>
-    </div>
-  </section>
+  <section class="pad wrap"><div class="banner"><div class="bg"><img src="images/p9.jpg" alt=""></div>
+    <div class="inner"><h2>Your fitting awaits</h2><p>Walk in or book ahead — we'll set aside time, a mirror, and a glass of something nice.</p><a href="#" data-book class="btn">Book a fitting</a></div>
+  </div></section>
 </main>
-<script src="../enhance.js?v=3"></script>
-<footer><div class="wrap">
-  <div class="fg">
-    <div><div class="brand display" style="font-size:1.7rem;letter-spacing:.14em">SAIRA</div><p style="margin-top:12px;max-width:32ch">A designer boutique for pieces made by hand and meant to last.</p></div>
-    <div><h4>Visit</h4><p>Shop No. 12, Jubilee Hills</p><p>Open 11am – 8pm, Tue–Sun</p><a href="#">Get directions</a></div>
-    <div><h4>Contact</h4><a href="#">hello@saira.studio</a><a href="#">+91 00000 00000</a><a href="#">Instagram</a></div>
-  </div>
-  <div class="fb"><span>© 2026 Saira Designer Boutique.</span><span>Sample site for demonstration.</span></div>
-</div></footer>
+
+<footer><div class="wrap"><div class="foot-grid">
+  <div><a class="brand" href="index.html" style="font-size:1.4rem">SAIRA</a><p style="margin-top:12px;max-width:32ch">A designer boutique for pieces made by hand and meant to last.</p></div>
+  <div><h4>Explore</h4><a href="index.html">Home</a><a href="collections.html">Collections</a><a href="atelier.html">Atelier</a><a href="visit.html">Visit</a></div>
+  <div><h4>Visit</h4><p>Jubilee Hills, Hyderabad</p><p>Open 11am – 8pm, Tue–Sun</p><a href="#">Get directions</a></div>
+  <div><h4>Contact</h4><a href="#">hello@saira.studio</a><a href="#">+91 00000 00000</a><a href="#">Instagram</a></div>
+</div><div class="foot-bottom"><span>© 2026 Saira Designer Boutique.</span><span>Sample site for demonstration.</span></div></div></footer>
+<script src="../enhance.js?v=4"></script>
 </body>
 </html>

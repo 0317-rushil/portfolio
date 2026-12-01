@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Book — Ironhand Tattoo Studio</title>
+<meta name="description" content="Book a free consultation or session at Ironhand tattoo studio, Anjuna." />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../base.css">
+<style>:root{--bg:#0c0a0a;--paper:#17110f;--ink:#f3eeec;--muted:#9a8f8c;--primary:#140f0e;--primary-d:#080605;--accent:#d8402f;--accent-d:#e05a49;--line:#2b2120;--font-display:"Oswald",Impact,sans-serif;--font-body:"Inter",system-ui,sans-serif;--btn-bg:#d8402f;--btn-fg:#fff;--ov1:rgba(10,8,8,.5);--ov2:rgba(216,64,47,.5);--tint:rgba(216,64,47,.12);--head-bg:rgba(12,10,10,.85)}.brand{font-weight:700;letter-spacing:.08em}</style>
+</head>
+<body class="dark" data-maps="Ironhand Tattoo Studio Anjuna Goa">
+<header><div class="wrap nav">
+  <a class="brand" href="index.html">IRON<span>HAND</span></a>
+  <ul><li><a href="index.html">Home</a></li><li><a href="work.html">Work</a></li><li><a href="artists.html">Artists</a></li><li><a href="book.html" class="active">Book</a></li></ul>
+  <a href="#" data-book class="btn">Book a session</a>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+<div class="mobile-menu" id="mobileMenu"><button class="close" id="closeMenu">×</button><a href="index.html">Home</a><a href="work.html">Work</a><a href="artists.html">Artists</a><a href="book.html">Book</a></div>
+
+<main>
+  <section class="page-hero"><div class="bg"><img src="images/p9.jpg" alt=""></div>
+    <div class="wrap in"><span class="eyebrow">Get started</span><h1>Book a Session</h1><p>Free consultations, no pressure. Bring your reference or just a vague idea.</p><div class="crumbs"><a href="index.html">Home</a> · Book</div></div>
+  </section>
+
+  <section class="pad wrap"><div class="visit-grid">
+    <div>
+      <div class="section-head"><span class="eyebrow">Good to know</span><h2>How booking works</h2></div>
+      <ul class="hours-list"><li><b>Consultation</b><span>Free, 20 min</span></li><li><b>Deposit</b><span>Secures your date</span></li><li><b>Open</b><span>12pm – 10pm, daily</span></li><li><b>Walk-ins</b><span>Welcome, subject to availability</span></li></ul>
+      <div class="visit-card" style="margin-top:24px"><h3>Find the studio</h3><p>Beach Road, Anjuna, North Goa.</p><a href="#" class="btn">Get directions</a><div class="map"></div></div>
+    </div>
+    <div class="visit-card">
+      <div id="resForm">
+        <div class="section-head" style="margin-bottom:8px"><span class="eyebrow">Request</span><h2 style="margin:8px 0">Book / enquire</h2></div>
+        <p style="color:var(--muted);margin-bottom:18px">Tell us your idea and we'll set up a free consult.</p>
+        <div class="form-field"><label>Name</label><input placeholder="Your name"></div>
+        <div class="form-field"><label>Phone / WhatsApp</label><input placeholder="Your number"></div>
+        <div class="form-field"><label>Your idea (size, placement, style)</label><textarea placeholder="e.g. fine-line forearm piece, ~10cm"></textarea></div>
+        <button class="btn" style="width:100%" id="resSend">Request consult</button>
+      </div>
+      <div id="resOk" style="display:none;text-align:center;padding:30px 0"><div style="font-size:3rem;color:var(--accent)">✓</div><h2 style="margin:8px 0">Request received!</h2><p style="color:var(--muted)">We'll message you to set up your consultation.</p></div>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="wrap"><div class="foot-grid">
+  <div><a class="brand" href="index.html" style="font-size:1.4rem">IRON<span>HAND</span></a><p style="margin-top:12px;max-width:32ch">Custom tattoo &amp; piercing studio. Clean work, honest artists, original art.</p></div>
+  <div><h4>Explore</h4><a href="index.html">Home</a><a href="work.html">Work</a><a href="artists.html">Artists</a><a href="book.html">Book</a></div>
+  <div><h4>Visit</h4><p>Beach Road, Anjuna</p><p>Open 12pm – 10pm</p><a href="#">Get directions</a></div>
+  <div><h4>Contact</h4><a href="#">ink@ironhand.studio</a><a href="#">+91 00000 00000</a><a href="#">Instagram</a></div>
+</div><div class="foot-bottom"><span>© 2026 Ironhand Tattoo Studio.</span><span>Sample site for demonstration.</span></div></div></footer>
+<script src="../enhance.js?v=4"></script>
+<script>(function(){var b=document.getElementById('resSend');if(b)b.addEventListener('click',function(){document.getElementById('resForm').style.display='none';document.getElementById('resOk').style.display='';});})();</script>
+</body>
+</html>

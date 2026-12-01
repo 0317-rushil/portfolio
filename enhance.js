@@ -83,6 +83,14 @@
     prog.style.width=(sh>0?st/sh*100:0)+'%';
     st>500?top.classList.add('show'):top.classList.remove('show');
   },{passive:true});
+  // ---- mobile menu (if present) ----
+  var burger=D.getElementById('burger'),mmenu=D.getElementById('mobileMenu');
+  if(burger&&mmenu){
+    burger.addEventListener('click',function(){mmenu.classList.add('open');});
+    var cl=D.getElementById('closeMenu');if(cl)cl.addEventListener('click',function(){mmenu.classList.remove('open');});
+    [].forEach.call(mmenu.querySelectorAll('a'),function(a){a.addEventListener('click',function(){mmenu.classList.remove('open');});});
+    D.addEventListener('keydown',function(e){if(e.key==='Escape')mmenu.classList.remove('open');});
+  }
   }
   if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
 })();

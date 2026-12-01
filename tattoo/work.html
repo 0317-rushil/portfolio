@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Work — Ironhand Tattoo Studio</title>
+<meta name="description" content="Recent tattoo work from Ironhand's resident artists." />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../base.css">
+<style>:root{--bg:#0c0a0a;--paper:#17110f;--ink:#f3eeec;--muted:#9a8f8c;--primary:#140f0e;--primary-d:#080605;--accent:#d8402f;--accent-d:#e05a49;--line:#2b2120;--font-display:"Oswald",Impact,sans-serif;--font-body:"Inter",system-ui,sans-serif;--btn-bg:#d8402f;--btn-fg:#fff;--ov1:rgba(10,8,8,.5);--ov2:rgba(216,64,47,.5);--tint:rgba(216,64,47,.12);--head-bg:rgba(12,10,10,.85)}.brand{font-weight:700;letter-spacing:.08em}</style>
+</head>
+<body class="dark" data-maps="Ironhand Tattoo Studio Anjuna Goa">
+<header><div class="wrap nav">
+  <a class="brand" href="index.html">IRON<span>HAND</span></a>
+  <ul><li><a href="index.html">Home</a></li><li><a href="work.html" class="active">Work</a></li><li><a href="artists.html">Artists</a></li><li><a href="book.html">Book</a></li></ul>
+  <a href="#" data-book class="btn">Book a session</a>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+<div class="mobile-menu" id="mobileMenu"><button class="close" id="closeMenu">×</button><a href="index.html">Home</a><a href="work.html">Work</a><a href="artists.html">Artists</a><a href="book.html">Book</a></div>
+
+<main>
+  <section class="page-hero"><div class="bg"><img src="images/p1.jpg" alt=""></div>
+    <div class="wrap in"><span class="eyebrow">Portfolio</span><h1>The Work</h1><p>A few recent pieces — tap any image to view it larger.</p><div class="crumbs"><a href="index.html">Home</a> · Work</div></div>
+  </section>
+
+  <section class="pad wrap">
+    <div class="gallery">
+      <div class="tile"><img src="images/p2.jpg" alt=""></div><div class="tile"><img src="images/p3.jpg" alt=""></div>
+      <div class="tile"><img src="images/p4.jpg" alt=""></div><div class="tile"><img src="images/p5.jpg" alt=""></div>
+      <div class="tile"><img src="images/p7.jpg" alt=""></div><div class="tile"><img src="images/p8.jpg" alt=""></div>
+      <div class="tile"><img src="images/p9.jpg" alt=""></div><div class="tile"><img src="images/p1.jpg" alt=""></div>
+    </div>
+  </section>
+
+  <section class="pad wrap" style="padding-top:0"><div class="banner"><div class="bg"><img src="images/p4.jpg" alt=""></div>
+    <div class="inner"><h2>Got a piece in mind?</h2><p>Bring your reference and we'll design something that's truly yours.</p><a href="#" data-book class="btn">Book a free consult</a></div>
+  </div></section>
+</main>
+
+<footer><div class="wrap"><div class="foot-grid">
+  <div><a class="brand" href="index.html" style="font-size:1.4rem">IRON<span>HAND</span></a><p style="margin-top:12px;max-width:32ch">Custom tattoo &amp; piercing studio. Clean work, honest artists, original art.</p></div>
+  <div><h4>Explore</h4><a href="index.html">Home</a><a href="work.html">Work</a><a href="artists.html">Artists</a><a href="book.html">Book</a></div>
+  <div><h4>Visit</h4><p>Beach Road, Anjuna</p><p>Open 12pm – 10pm</p><a href="#">Get directions</a></div>
+  <div><h4>Contact</h4><a href="#">ink@ironhand.studio</a><a href="#">+91 00000 00000</a><a href="#">Instagram</a></div>
+</div><div class="foot-bottom"><span>© 2026 Ironhand Tattoo Studio.</span><span>Sample site for demonstration.</span></div></div></footer>
+<div class="lightbox" id="lightbox"><button class="x" id="lbClose">×</button><img id="lbImg" src="" alt=""></div>
+<script src="../enhance.js?v=4"></script>
+<script>(function(){var lb=document.getElementById('lightbox'),im=document.getElementById('lbImg');document.querySelectorAll('.tile img').forEach(function(g){g.parentElement.addEventListener('click',function(){im.src=g.src;lb.classList.add('open');});});function c(){lb.classList.remove('open');}document.getElementById('lbClose').onclick=c;lb.onclick=function(e){if(e.target===lb)c();};document.addEventListener('keydown',function(e){if(e.key==='Escape')c();});})();</script>
+</body>
+</html>

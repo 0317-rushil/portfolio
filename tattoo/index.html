@@ -1,130 +1,72 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Ironhand — Tattoo Studio</title>
 <meta name="description" content="Ironhand is a custom tattoo studio — bespoke designs, clean work, resident artists." />
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{--bg:#0c0a0a;--panel:#151111;--panel2:#1c1616;--ink:#f3eeec;--muted:#9a8f8c;--red:#d23b2e;--red-d:#b02a1f;--line:#2b2222;--r:12px}
-  *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-  body{font-family:"Inter",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-weight:300;-webkit-font-smoothing:antialiased}
-  img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
-  .display{font-family:"Oswald",Impact,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.02em;line-height:1}
-  .wrap{width:min(1140px,92%);margin-inline:auto}
-  .eyebrow{font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--red);font-weight:600;font-family:"Oswald",sans-serif}
-  .btn{display:inline-block;background:var(--red);color:#fff;padding:14px 28px;font-family:"Oswald",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:.86rem;border:none;cursor:pointer;transition:.2s}
-  .btn:hover{background:#fff;color:var(--bg)}
-  .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}.btn.ghost:hover{border-color:var(--red);color:var(--red);background:transparent}
-  header{position:sticky;top:0;z-index:50;background:rgba(12,10,10,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
-  .brand{font-family:"Oswald",sans-serif;font-size:1.6rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.brand span{color:var(--red)}
-  .nav ul{display:flex;gap:28px;list-style:none;font-family:"Oswald",sans-serif;font-size:.84rem;text-transform:uppercase;letter-spacing:.06em}.nav ul a{color:var(--muted)}.nav ul a:hover{color:var(--ink)}
-  @media(max-width:800px){.nav ul{display:none}}
-  .hero{position:relative;overflow:hidden;min-height:90vh;display:flex;align-items:flex-end}
-  .hero .bg{position:absolute;inset:0}.hero .bg img{width:100%;height:100%;object-fit:cover;filter:grayscale(.2) contrast(1.05)}
-  .hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bg) 6%,rgba(12,10,10,.4) 55%,rgba(12,10,10,.65) 100%)}
-  .hero .in{position:relative;z-index:1;padding:0 0 70px}
-  .hero h1{font-size:clamp(3.4rem,10vw,8rem);margin:14px 0 18px}.hero h1 em{color:var(--red);font-style:normal}
-  .hero p{color:var(--muted);max-width:44ch;margin-bottom:28px;font-size:1.12rem}
-  .ticker{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap}
-  .ticker div{display:inline-block;padding:12px 0;font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.1em;animation:sc 20s linear infinite}
-  .ticker span{margin:0 24px}@keyframes sc{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-  section.pad{padding:92px 0}
-  .head{max-width:54ch}.head h2{font-size:clamp(2.2rem,5vw,3.4rem);margin:12px 0}.head p{color:var(--muted)}
-  .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
-  .col{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:28px}
-  .col .n{font-family:"Oswald",sans-serif;font-size:2.4rem;color:var(--red);line-height:1}
-  .col h3{font-family:"Oswald",sans-serif;font-size:1.5rem;text-transform:uppercase;margin:8px 0 8px}.col p{color:var(--muted);font-size:.94rem}
-  @media(max-width:800px){.cols{grid-template-columns:1fr}}
-  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
-  .gallery .t{overflow:hidden;border-radius:10px;aspect-ratio:3/4;position:relative}.gallery img{width:100%;height:100%;object-fit:cover;transition:.5s}.gallery .t:hover img{transform:scale(1.07)}
-  .gallery .big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
-  @media(max-width:700px){.gallery{grid-template-columns:1fr 1fr}.gallery .big{grid-column:span 2;grid-row:auto;aspect-ratio:1/1}}
-  .split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
-  .split img{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%;filter:grayscale(.15)}
-  .split h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:16px}.split p{color:var(--muted);margin-bottom:12px}
-  @media(max-width:800px){.split{grid-template-columns:1fr;gap:28px}}
-  .cta{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:72px 32px;text-align:center}
-  .cta h2{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:12px}.cta h2 em{color:var(--red);font-style:normal}.cta p{color:var(--muted);max-width:42ch;margin:0 auto 26px}
-  footer{background:#070505;border-top:1px solid var(--line);padding:52px 0 26px}
-  .fg{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:34px}footer .brand{color:#fff}
-  footer h4{color:#fff;font-family:"Oswald",sans-serif;font-size:.86rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
-  footer a,footer p{display:block;color:#9a8f8c;margin-bottom:8px;font-size:.95rem}footer a:hover{color:var(--red)}
-  .fb{border-top:1px solid var(--line);margin-top:32px;padding-top:20px;font-size:.82rem;color:#6b6260;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-  @media(max-width:800px){.fg{grid-template-columns:1fr;gap:24px}}
-</style>
+<link rel="stylesheet" href="../base.css">
+<style>:root{--bg:#0c0a0a;--paper:#17110f;--ink:#f3eeec;--muted:#9a8f8c;--primary:#140f0e;--primary-d:#080605;--accent:#d8402f;--accent-d:#e05a49;--line:#2b2120;--font-display:"Oswald",Impact,sans-serif;--font-body:"Inter",system-ui,sans-serif;--btn-bg:#d8402f;--btn-fg:#fff;--ov1:rgba(10,8,8,.5);--ov2:rgba(216,64,47,.5);--tint:rgba(216,64,47,.12);--head-bg:rgba(12,10,10,.85)}.brand{font-weight:700;letter-spacing:.08em}</style>
 </head>
-<body data-maps="Ironhand Tattoo Studio Anjuna Goa">
+<body class="dark" data-maps="Ironhand Tattoo Studio Anjuna Goa">
 <header><div class="wrap nav">
-  <div class="brand">IRON<span>HAND</span></div>
-  <ul><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#artists">Artists</a></li><li><a href="#book">Book</a></li></ul>
-  <a href="#book" class="btn">Book a session</a>
+  <a class="brand" href="index.html">IRON<span>HAND</span></a>
+  <ul><li><a href="index.html" class="active">Home</a></li><li><a href="work.html">Work</a></li><li><a href="artists.html">Artists</a></li><li><a href="book.html">Book</a></li></ul>
+  <a href="#" data-book class="btn">Book a session</a>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
 </div></header>
+<div class="mobile-menu" id="mobileMenu"><button class="close" id="closeMenu">×</button><a href="index.html">Home</a><a href="work.html">Work</a><a href="artists.html">Artists</a><a href="book.html">Book</a></div>
+
 <main>
-  <section class="hero">
-    <div class="bg"><img src="images/p1.jpg" alt="Tattoo work"></div>
-    <div class="wrap in">
-      <span class="eyebrow">Custom Tattoo Studio</span>
-      <h1 class="display">Ink that<br><em>means</em> something.</h1>
-      <p>Bespoke designs, clean needles, resident artists. Walk in with an idea — walk out with a story.</p>
-      <div style="display:flex;gap:12px;flex-wrap:wrap"><a href="#work" class="btn">See the work</a><a href="#book" class="btn ghost">Free consult</a></div>
+  <section class="hero"><div class="wrap hero-grid">
+    <div><span class="eyebrow">Custom Tattoo Studio · Anjuna</span><h1>Ink that means something.</h1>
+      <p class="lead">Bespoke designs, clean needles, resident artists. Walk in with an idea — walk out with a story.</p>
+      <div class="hero-cta"><a href="work.html" class="btn">See the work</a><a href="book.html" class="ghostlink">Free consult →</a></div>
+    </div>
+    <div class="hero-art"><img src="images/p1.jpg" alt="Tattoo work"><div class="hero-badge">Walk-ins welcome<small>Open 12 – 10pm</small></div></div>
+  </div></section>
+
+  <div class="strip"><div class="wrap"><div><span class="dot"></span> Custom design</div><div><span class="dot"></span> Fine line</div><div><span class="dot"></span> Black &amp; grey</div><div><span class="dot"></span> Cover-ups &amp; piercing</div></div></div>
+
+  <section class="pad wrap">
+    <div class="section-head center"><span class="eyebrow">What we do</span><h2>Your idea, our craft</h2><p>Every piece is drawn for you — never pulled off a wall.</p></div>
+    <div class="feat-grid">
+      <div class="feat"><div class="ic">✒</div><h3>Custom Design</h3><p>We sketch an original piece around your concept, size and placement.</p></div>
+      <div class="feat"><div class="ic">◆</div><h3>Black &amp; Grey / Colour</h3><p>Fine line, realism, traditional or watercolour — our artists do it all.</p></div>
+      <div class="feat"><div class="ic">●</div><h3>Cover-ups &amp; Piercing</h3><p>Reworking old ink and precise, hygienic piercings.</p></div>
     </div>
   </section>
-  <div class="ticker"><div><span>Custom Design ✦</span><span>Fine Line ✦</span><span>Black & Grey ✦</span><span>Cover-ups ✦</span><span>Piercing ✦</span><span>Custom Design ✦</span><span>Fine Line ✦</span><span>Black & Grey ✦</span><span>Cover-ups ✦</span><span>Piercing ✦</span></div></div>
 
-  <section class="pad wrap" id="services">
-    <div class="head"><span class="eyebrow">What we do</span><h2 class="display">Your idea, our craft</h2><p>Every piece is drawn for you — never pulled off a wall.</p></div>
-    <div class="cols">
-      <div class="col"><div class="n">01</div><h3>Custom Design</h3><p>We sketch an original piece around your concept, size and placement.</p></div>
-      <div class="col"><div class="n">02</div><h3>Black & Grey / Colour</h3><p>Fine line, realism, traditional or watercolour — our artists do it all.</p></div>
-      <div class="col"><div class="n">03</div><h3>Cover-ups & Piercing</h3><p>Reworking old ink and precise, hygienic piercings.</p></div>
-    </div>
-  </section>
-
-  <section class="pad wrap" id="work" style="padding-top:0">
-    <div class="head"><span class="eyebrow">Portfolio</span><h2 class="display">Recent work</h2></div>
+  <section class="pad wrap" style="padding-top:0">
+    <div class="section-head center"><span class="eyebrow">Portfolio</span><h2>Recent work</h2></div>
     <div class="gallery">
-      <div class="t big"><img src="images/p2.jpg" alt=""></div>
-      <div class="t"><img src="images/p3.jpg" alt=""></div>
-      <div class="t"><img src="images/p4.jpg" alt=""></div>
-      <div class="t"><img src="images/p5.jpg" alt=""></div>
-      <div class="t"><img src="images/p7.jpg" alt=""></div>
+      <div class="tile tall"><img src="images/p2.jpg" alt=""></div><div class="tile"><img src="images/p3.jpg" alt=""></div>
+      <div class="tile"><img src="images/p4.jpg" alt=""></div><div class="tile"><img src="images/p5.jpg" alt=""></div>
+      <div class="tile"><img src="images/p7.jpg" alt=""></div>
     </div>
+    <div style="text-align:center;margin-top:28px"><a href="work.html" class="btn ghost">See the full portfolio</a></div>
   </section>
 
-  <section class="pad wrap" id="artists">
-    <div class="split">
-      <img src="images/p8.jpg" alt="Artist at work">
-      <div>
-        <span class="eyebrow">The studio</span>
-        <h2 class="display">Clean, careful, no egos.</h2>
-        <p>Ironhand is a single-use-needle, fully sterilised studio where comfort matters as much as the art. Our resident artists have years of experience across styles.</p>
-        <p>Nervous? First timer? Good — we'll talk you through every step and make sure you love it before we start.</p>
-        <a href="#book" class="btn" style="margin-top:14px">Meet the artists</a>
-      </div>
+  <section class="pad wrap" style="padding-top:0"><div class="split rev">
+    <div class="art"><img src="images/p8.jpg" alt=""></div>
+    <div class="section-head"><span class="eyebrow">The studio</span><h2>Clean, careful, no egos.</h2>
+      <p>Ironhand is a single-use-needle, fully sterilised studio where comfort matters as much as the art. Nervous or a first-timer? Good — we'll talk you through every step.</p>
+      <a href="artists.html" class="btn" style="margin-top:16px">Meet the artists</a>
     </div>
-  </section>
+  </div></section>
 
-  <section class="pad wrap" id="book">
-    <div class="cta">
-      <span class="eyebrow">Ready?</span>
-      <h2 class="display">Let's make something <em>permanent.</em></h2>
-      <p>Free consultations, no pressure. Bring your reference, your questions, or just a vague idea.</p>
-      <a href="#" class="btn">Book a free consult</a>
-    </div>
-  </section>
+  <section class="pad wrap"><div class="banner"><div class="bg"><img src="images/p9.jpg" alt=""></div>
+    <div class="inner"><h2>Let's make something permanent</h2><p>Free consultations, no pressure. Bring your reference or just a vague idea.</p><a href="#" data-book class="btn">Book a free consult</a></div>
+  </div></section>
 </main>
-<script src="../enhance.js?v=3"></script>
-<footer><div class="wrap">
-  <div class="fg">
-    <div><div class="brand display" style="font-size:1.5rem">IRON<span style="color:var(--red)">HAND</span></div><p style="margin-top:12px;max-width:32ch">Custom tattoo & piercing studio. Clean work, honest artists, original art.</p></div>
-    <div><h4>Visit</h4><p>Beach Road, Anjuna</p><p>Open 12pm – 10pm</p><a href="#">Get directions</a></div>
-    <div><h4>Contact</h4><a href="#">ink@ironhand.studio</a><a href="#">+91 00000 00000</a><a href="#">Instagram</a></div>
-  </div>
-  <div class="fb"><span>© 2026 Ironhand Tattoo Studio.</span><span>Sample site for demonstration.</span></div>
-</div></footer>
+
+<footer><div class="wrap"><div class="foot-grid">
+  <div><a class="brand" href="index.html" style="font-size:1.4rem">IRON<span>HAND</span></a><p style="margin-top:12px;max-width:32ch">Custom tattoo &amp; piercing studio. Clean work, honest artists, original art.</p></div>
+  <div><h4>Explore</h4><a href="index.html">Home</a><a href="work.html">Work</a><a href="artists.html">Artists</a><a href="book.html">Book</a></div>
+  <div><h4>Visit</h4><p>Beach Road, Anjuna</p><p>Open 12pm – 10pm</p><a href="#">Get directions</a></div>
+  <div><h4>Contact</h4><a href="#">ink@ironhand.studio</a><a href="#">+91 00000 00000</a><a href="#">Instagram</a></div>
+</div><div class="foot-bottom"><span>© 2026 Ironhand Tattoo Studio.</span><span>Sample site for demonstration.</span></div></div></footer>
+<script src="../enhance.js?v=4"></script>
 </body>
 </html>

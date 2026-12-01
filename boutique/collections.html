@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Collections — Saira Boutique</title>
+<meta name="description" content="Explore Saira's collections — ready-to-wear, bridal couture, resort and festive." />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../base.css">
+<style>:root{--bg:#f6f1ea;--paper:#fbf7f1;--ink:#2a2230;--muted:#8b8193;--primary:#4b2a43;--primary-d:#371e31;--accent:#c3a053;--accent-d:#a9873d;--line:#e9dfd3;--font-display:"Cormorant Garamond",Georgia,serif;--font-body:"Jost",system-ui,sans-serif;--btn-fg:#f7f0e6;--ov1:rgba(55,30,49,.72);--ov2:rgba(169,135,61,.72);--tint:rgba(75,42,67,.08);--head-bg:rgba(246,241,234,.9)}.brand{letter-spacing:.14em}</style>
+</head>
+<body data-maps="Saira Designer Boutique Jubilee Hills Hyderabad">
+<header><div class="wrap nav">
+  <a class="brand" href="index.html">SAIRA</a>
+  <ul><li><a href="index.html">Home</a></li><li><a href="collections.html" class="active">Collections</a></li><li><a href="atelier.html">Atelier</a></li><li><a href="visit.html">Visit</a></li></ul>
+  <a href="#" data-book class="btn">Book a fitting</a>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+<div class="mobile-menu" id="mobileMenu"><button class="close" id="closeMenu">×</button><a href="index.html">Home</a><a href="collections.html">Collections</a><a href="atelier.html">Atelier</a><a href="visit.html">Visit</a></div>
+
+<main>
+  <section class="page-hero"><div class="bg"><img src="images/p5.jpg" alt=""></div>
+    <div class="wrap in"><span class="eyebrow">The wardrobe</span><h1>Collections</h1><p>Pieces for the everyday and the unforgettable — tap any look to view it larger.</p><div class="crumbs"><a href="index.html">Home</a> · Collections</div></div>
+  </section>
+
+  <section class="pad wrap"><div class="split">
+    <div class="art"><img src="images/p1.jpg" alt=""></div>
+    <div class="section-head"><span class="eyebrow">Line 01</span><h2>Ready-to-Wear</h2><p>Easy, elevated everyday pieces in breathable cottons, linens and silks — made to layer, travel and live in.</p></div>
+  </div></section>
+  <section class="pad wrap" style="padding-top:0"><div class="split rev">
+    <div class="art"><img src="images/p6.jpg" alt=""></div>
+    <div class="section-head"><span class="eyebrow">Line 02</span><h2>Bridal &amp; Couture</h2><p>Bespoke lehengas, gowns and sarees, hand-embroidered and fitted to you over careful sittings for the day you'll never forget.</p></div>
+  </div></section>
+  <section class="pad wrap" style="padding-top:0"><div class="split">
+    <div class="art"><img src="images/p4.jpg" alt=""></div>
+    <div class="section-head"><span class="eyebrow">Line 03</span><h2>Resort &amp; Festive</h2><p>Statement edits for weddings, parties and getaways — colour, drape and a little drama.</p></div>
+  </div></section>
+
+  <section class="pad wrap" style="padding-top:0">
+    <div class="section-head center"><span class="eyebrow">Lookbook</span><h2>The full edit</h2></div>
+    <div class="gallery">
+      <div class="tile"><img src="images/p7.jpg" alt=""></div><div class="tile"><img src="images/p8.jpg" alt=""></div>
+      <div class="tile"><img src="images/p9.jpg" alt=""></div><div class="tile"><img src="images/p10.jpg" alt=""></div>
+      <div class="tile"><img src="images/p1.jpg" alt=""></div><div class="tile"><img src="images/p2.jpg" alt=""></div>
+      <div class="tile"><img src="images/p4.jpg" alt=""></div><div class="tile"><img src="images/p6.jpg" alt=""></div>
+    </div>
+  </section>
+
+  <section class="pad wrap" style="padding-top:0"><div class="banner"><div class="bg"><img src="images/p8.jpg" alt=""></div>
+    <div class="inner"><h2>Find your piece</h2><p>Book a styling appointment and we'll pull looks in your size, for your occasion.</p><a href="#" data-book class="btn">Book a fitting</a></div>
+  </div></section>
+</main>
+
+<footer><div class="wrap"><div class="foot-grid">
+  <div><a class="brand" href="index.html" style="font-size:1.4rem">SAIRA</a><p style="margin-top:12px;max-width:32ch">A designer boutique for pieces made by hand and meant to last.</p></div>
+  <div><h4>Explore</h4><a href="index.html">Home</a><a href="collections.html">Collections</a><a href="atelier.html">Atelier</a><a href="visit.html">Visit</a></div>
+  <div><h4>Visit</h4><p>Jubilee Hills, Hyderabad</p><p>Open 11am – 8pm, Tue–Sun</p><a href="#">Get directions</a></div>
+  <div><h4>Contact</h4><a href="#">hello@saira.studio</a><a href="#">+91 00000 00000</a><a href="#">Instagram</a></div>
+</div><div class="foot-bottom"><span>© 2026 Saira Designer Boutique.</span><span>Sample site for demonstration.</span></div></div></footer>
+<div class="lightbox" id="lightbox"><button class="x" id="lbClose">×</button><img id="lbImg" src="" alt=""></div>
+<script src="../enhance.js?v=4"></script>
+<script>(function(){var lb=document.getElementById('lightbox'),im=document.getElementById('lbImg');document.querySelectorAll('.tile img').forEach(function(g){g.parentElement.addEventListener('click',function(){im.src=g.src;lb.classList.add('open');});});function c(){lb.classList.remove('open');}document.getElementById('lbClose').onclick=c;lb.onclick=function(e){if(e.target===lb)c();};document.addEventListener('keydown',function(e){if(e.key==='Escape')c();});})();</script>
+</body>
+</html>
