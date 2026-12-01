@@ -1,6 +1,7 @@
 /* Shared enhancement: scroll-reveal animations + working booking modal + live links.
    No-JS safe: .reveal class is only added by this script, so content shows if JS is off. */
 (function(){
+  function run(){
   var D=document;
   // ---- inject own stylesheet (path derived from this script's src) ----
   try{
@@ -82,4 +83,6 @@
     prog.style.width=(sh>0?st/sh*100:0)+'%';
     st>500?top.classList.add('show'):top.classList.remove('show');
   },{passive:true});
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
 })();
