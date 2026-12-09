@@ -7,7 +7,7 @@
 <meta name="description" content="Game logo and identity design: layered, store-ready logos with app icons, loading screens and store capsules.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Cinzel:wght@700;900&family=Orbitron:wght@700;900&family=Titan+One&family=Pirata+One&family=Rye&family=Bungee&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Cinzel:wght@700;900&family=Orbitron:wght@700;900&family=Titan+One&family=Pirata+One&family=Rye&family=Bungee&family=Yellowtail&family=Press+Start+2P&family=Shojumaru&family=Shrikhand&family=Righteous&display=swap" rel="stylesheet">
 <style>
   :root{--bg:#0D0B11;--card:#16131C;--card2:#1E1A26;--line:#2A2533;--text:#F4F1F8;--mute:#A49DB0;--acc:#FFD23F}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -37,7 +37,7 @@
 
   .showcase{position:relative;padding:0 0 70px}
   .showcase::before{content:"";position:absolute;left:0;right:0;top:12%;height:58%;background:var(--acc);transform:skewY(-3deg);z-index:0}
-  .cards{position:relative;z-index:1;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+  .cards{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
   .gcard{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/4.4;text-decoration:none;display:block;border:2px solid #000;box-shadow:0 24px 50px -18px rgba(0,0,0,.7);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
   .gcard:hover{transform:translateY(-10px) rotate(-1deg)}
   .gcard .bg{position:absolute;inset:0}
@@ -45,10 +45,27 @@
   .gcard .lg{position:absolute;left:6%;right:6%;top:14%}
   .gcard .lg svg{width:100%;display:block;filter:drop-shadow(0 10px 18px rgba(0,0,0,.5))}
   .gcard .info{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(transparent,rgba(0,0,0,.92) 38%);text-align:center}
+  .gcard .info em{display:inline-block;font-style:normal;font-weight:900;font-size:10px;letter-spacing:.16em;background:var(--acc);color:#000;border-radius:6px;padding:3px 7px;margin-bottom:6px;text-transform:uppercase}
   .gcard .info b{display:block;font-weight:900;font-size:17px;text-transform:uppercase;letter-spacing:-.01em}
   .gcard .info small{display:block;color:#cfc9d9;font-size:12px;margin:2px 0 12px}
   .gcard .info span{display:block;background:#fff;color:#000;border-radius:10px;padding:9px;font-weight:900;font-size:11px;letter-spacing:.14em}
   .showcase .note{position:relative;z-index:1;text-align:center;margin-top:34px;color:var(--mute);font-weight:700;font-size:14px}
+
+
+  .gcard.tall .lg{left:24%;right:24%;top:6%}
+  .gcard.cta{background:var(--card);display:grid;place-items:center;text-align:center;border:2px dashed #3a3445}
+  .gcard.cta b{display:block;font-weight:900;font-size:44px;line-height:.92;letter-spacing:-.04em;color:var(--acc)}
+  .gcard.cta small{display:block;color:var(--mute);font-size:13px;margin:14px 20px 18px}
+  .gcard.cta span{display:inline-block;background:#fff;color:#000;border-radius:10px;padding:10px 18px;font-weight:900;font-size:11px;letter-spacing:.14em}
+  .banner.tall .lg{width:auto;height:92%}.banner.tall .lg svg{height:100%;width:auto}
+  .capsule.tall .lg{width:auto;height:94%}.capsule.tall .lg svg{height:100%;width:auto}
+  .screen.tall .lg{left:16%;right:16%;top:14%}
+  .anat.tall svg{aspect-ratio:auto;height:250px}
+  .anat svg{object-fit:contain}
+  .flick{animation:flick 5s infinite}
+  @keyframes flick{0%,86%,100%{opacity:1}87%{opacity:.25}88%{opacity:1}90%{opacity:.15}92%{opacity:1}}
+  .blink{animation:blink 1.1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
 
   /* case */
   .case{padding:100px 0;border-top:1px solid var(--line)}
@@ -153,14 +170,14 @@
   <h1 class="h">Logos that<br>sell the <em>game</em><br>before the trailer.</h1>
   <div>
     <p>I'm <b>Rushil Yendluri</b>, a <span class="hl">game logo &amp; identity designer</span>. I make layered, store-ready logos for mobile and PC games, then carry them into the app icon, the loading screen and the store capsule, so the whole game looks like one product.</p>
-    <p>Every logo below is built in vector, layer by layer: outline, colour, bevel, light and effects. That means it can be animated, recoloured for events, and stays sharp from a 48px icon to a 4K title screen.</p>
-    <div class="stats"><div><b>5</b>game identities</div><div><b>4</b>layers per logo</div><div><b>100%</b>vector</div></div>
+    <p>I don't have one house style. Every game below gets its own look, from 3D gold to a real neon sign, pixel art, an engraved tarot card and an ink brush stroke, because the logo should feel like the game, not like the designer.</p>
+    <div class="stats"><div><b>7</b>game identities</div><div><b>7</b>different styles</div><div><b>100%</b>vector</div></div>
   </div>
 </section>
 
 <section class="showcase" id="work"><div class="wrap">
   <div class="cards" id="cards"></div>
-  <p class="note">Five original game concepts: fantasy, racing, casual, horror and sci-fi. Scroll for the full breakdowns.</p>
+  <p class="note">Seven original games, seven different styles. Scroll for the full breakdowns.</p>
 </div></section>
 
 <main id="cases"></main>
@@ -184,7 +201,7 @@
   <h2 class="h">Got a game that<br>needs a logo?</h2>
   <p>Send me the name, the genre and a couple of games you love the look of. I'll reply within 24 hours with how I'd approach it.</p>
   <a class="btn" href="mailto:0317rushil@gmail.com?subject=Game%20logo%20project">0317RUSHIL@GMAIL.COM</a>
-  <footer>All five games shown are original concepts created for this portfolio. · Also see my <a href="../brand/">minimal app identities</a>. · © 2026 Rushil Yendluri</footer>
+  <footer>All seven games shown are original concepts created for this portfolio. · Also see my <a href="../brand/">minimal app identities</a>. · © 2026 Rushil Yendluri</footer>
 </div></section>
 
 <script>
@@ -239,6 +256,12 @@ const ribbon = (x1, x2, y, h, fill, ink, lvl, defsArr) => {
 function shade(hex){ if (!hex.startsWith('#')) return '#5a0b12'; const n = parseInt(hex.slice(1), 16); const f = v => Math.max(0, Math.round(v * .62)); return '#' + [n >> 16, n >> 8 & 255, n & 255].map(f).map(v => v.toString(16).padStart(2, '0')).join(''); }
 const sparkle = (x, y, r, c) => `<path d="M${x} ${y - r} Q${x + r * .18} ${y - r * .18} ${x + r} ${y} Q${x + r * .18} ${y + r * .18} ${x} ${y + r} Q${x - r * .18} ${y + r * .18} ${x - r} ${y} Q${x - r * .18} ${y - r * .18} ${x} ${y - r} Z" fill="${c}"/>`;
 
+
+const INK = '#141016';
+const arcPath = (cx, cy, r, a0, a1) => { const p = a => [cx + r * Math.cos(a * Math.PI / 180), cy + r * Math.sin(a * Math.PI / 180)];
+  const [x0, y0] = p(a0), [x1, y1] = p(a1); return `M${x0.toFixed(1)} ${y0.toFixed(1)} A${r} ${r} 0 ${Math.abs(a1 - a0) > 180 ? 1 : 0} 1 ${x1.toFixed(1)} ${y1.toFixed(1)}`; };
+function rough(scale = 7, freq = .045){ const id = uid('rf'); return { def: `<filter id="${id}" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="${freq}" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="${scale}"/></filter>`, url: `url(#${id})` }; }
+
 /* ============ EMBLEMS ============ */
 function emberEmblem(lvl){
   const ink = '#1a0600'; let d = '';
@@ -262,15 +285,7 @@ function emberEmblem(lvl){
   d += `<path d="M400 205 C420 225 426 245 418 265 C413 278 406 284 400 285 C394 284 387 278 382 265 C376 248 388 232 400 205 Z" fill="${lvl < 2 ? PAPER : '#FFE36A'}" ${lvl < 2 ? `stroke="${ink}" stroke-width="3"` : ''}/>`;
   return d;
 }
-function voltBolt(lvl, glow = true){
-  const ink = '#03040a'; const y = grad([[0, '#FFFBA8'], [.5, '#FFE03A'], [1, '#FF9D00']]);
-  let d = `<defs>${y.def}</defs>`;
-  const pts = '432,78 376,200 412,200 386,304 464,168 427,168 454,78';
-  if (lvl >= 4 && glow){ const f = blur(10); d += `<defs>${f.def}</defs><polygon points="${pts}" fill="#FFD400" filter="${f.url}" opacity=".9"/>`; }
-  d += `<polygon points="${pts}" fill="${pick(lvl, '#FFD400', y.url)}" stroke="${ink}" stroke-width="9" stroke-linejoin="round"/>`;
-  if (lvl >= 3) d += `<polygon points="432,92 392,190 412,190 430,92" fill="#fff" opacity=".45"/>`;
-  return d;
-}
+
 function bloopMascot(lvl){
   const ink = '#1B1446'; const body = grad([[0, '#8BEBFF'], [1, '#1E9FE6']]);
   let d = `<defs>${body.def}</defs>`;
@@ -282,41 +297,94 @@ function bloopMascot(lvl){
   d += `<path d="M386 162 Q400 178 414 162" fill="${lvl < 2 ? 'none' : '#C2185B'}" stroke="${ink}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>`;
   return d;
 }
-function hollowMoon(lvl, r = 120, cx = 400, cy = 170){
-  const m = grad([[0, '#F6F8EC'], [1, '#AFC197']]); let d = `<defs>${m.def}</defs>`;
-  if (lvl >= 4){ const f = blur(26); d += `<defs>${f.def}</defs><circle cx="${cx}" cy="${cy}" r="${r * 1.12}" fill="#CFE8B0" opacity=".45" filter="${f.url}"/>`; }
-  d += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${pick(lvl, '#D6E2C2', m.url)}" stroke="#050806" stroke-width="${lvl < 2 ? 6 : 0}"/>`;
-  if (lvl >= 2) [[-.35, -.25, .2], [.3, .1, .14], [-.05, .4, .1], [.4, -.4, .08]].forEach(([a, b, s]) => d += `<circle cx="${cx + a * r}" cy="${cy + b * r}" r="${s * r}" fill="#7f9370" opacity=".22"/>`);
-  return d;
+
+
+/* --- neon tube helper: content uses inherited stroke --- */
+function tube(content, color, lvl, w = 6){
+  if (lvl < 2) return `<g fill="none" stroke="${INK}" stroke-width="2.5" stroke-linejoin="round">${content}</g>`;
+  if (lvl < 3) return `<g fill="none" stroke="#4a4858" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${content}</g><g fill="none" stroke="#8d8a9c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".7">${content}</g>`;
+  let s = '';
+  if (lvl >= 4){ const f = blur(9); s += `<defs>${f.def}</defs><g fill="none" stroke="${color}" stroke-width="${w * 3}" filter="${f.url}" opacity=".95">${content}</g>`; }
+  return s + `<g fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${content}</g><g fill="none" stroke="#fff" stroke-width="${Math.max(1.4, w / 3)}" stroke-linecap="round" stroke-linejoin="round" opacity=".9">${content}</g>`;
 }
-function vine(points, ink, lvl, thorn){
-  // sample a cubic bezier and draw it with thorn markers on every vertex
-  const [p0, p1, p2, p3] = points; let path = '';
-  for (let i = 0; i <= 7; i++){ const t = i / 7, u = 1 - t;
-    const x = u*u*u*p0[0] + 3*u*u*t*p1[0] + 3*u*t*t*p2[0] + t*t*t*p3[0];
-    const y = u*u*u*p0[1] + 3*u*u*t*p1[1] + 3*u*t*t*p2[1] + t*t*t*p3[1];
-    path += (i ? ' L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1); }
-  return `<path d="${path}" fill="none" stroke="${ink}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" marker-mid="url(#${thorn})"/>`;
+const BOLT = '<polyline points="128,78 92,176 138,176 104,282"/>';
+
+/* --- tarot tower (engraved line art) --- */
+function tarotTower(L, G, BG, lvl){
+  let s = '';
+  const hatch = uid('ht'); let hl = '';
+  for (let y = 120; y < 370; y += 6) hl += `<line x1="200" y1="${y + 20}" x2="236" y2="${y - 16}"/>`;
+  s += `<defs><clipPath id="${hatch}"><rect x="206" y="200" width="24" height="160"/><rect x="152" y="268" width="16" height="92"/></clipPath></defs>`;
+  s += `<g fill="${BG}" stroke="${L}" stroke-width="2" stroke-linejoin="round">
+    <path d="M140 360 V270 L155 248 L170 270 V360 Z"/>
+    <path d="M170 360 V200 H230 V360 Z"/>
+    <path d="M164 200 V186 H174 V194 H184 V186 H194 V194 H206 V186 H216 V194 H226 V186 H236 V200 Z"/>
+    <path d="M176 186 L200 118 L224 186 Z"/>
+    <path d="M186 250 V232 Q200 214 214 232 V250 Z"/>
+    <path d="M190 300 V288 Q200 278 210 288 V300 Z"/><path d="M190 340 V328 Q200 318 210 328 V340 Z"/>
+    <path d="M150 300 V290 Q155 284 160 290 V300 Z"/></g>
+    <g stroke="${L}" stroke-width=".8" clip-path="url(#${hatch})">${hl}</g>
+    <line x1="200" y1="118" x2="200" y2="100" stroke="${G}" stroke-width="2"/><circle cx="200" cy="96" r="4" fill="none" stroke="${G}" stroke-width="1.6"/>`;
+  if (lvl >= 4){ const f = blur(10); s += `<defs>${f.def}</defs><circle cx="200" cy="241" r="26" fill="#D9F28A" opacity=".55" filter="${f.url}"/>`; }
+  s += `<path d="M190 250 V236 Q200 224 210 236 V250 Z" fill="${lvl >= 3 ? '#E8F7A0' : BG}" stroke="${L}" stroke-width="1"/>`;
+  return s;
 }
-function orbitalBadge(lvl){
-  const ink = '#1a0d1f'; const brass = grad([[0, '#FFF0B8'], [.45, '#F0B744'], [1, '#8A5A12']]);
-  const space = rgrad([[0, '#3a2a8a'], [1, '#100a2c']]); const planet = grad([[0, '#9BF0FF'], [1, '#3C5BFF']]);
-  let d = `<defs>${brass.def}${space.def}${planet.def}</defs>`;
-  const cx = 400, cy = 165, R = 132, r = 74; let pts = [];
-  for (let k = 0; k < 12; k++){ const a = (-90 + k * 30) * Math.PI / 180, rr = k % 2 ? r : R; pts.push([cx + rr * Math.cos(a), cy + rr * Math.sin(a)]); }
-  d += `<polygon points="${pts.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ')}" fill="${pick(lvl, '#E8AE3C', brass.url)}" stroke="${ink}" stroke-width="8" stroke-linejoin="round"/>`;
-  pts.filter((_, k) => k % 2 === 0).forEach(([x, y]) => d += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="14" fill="${pick(lvl, '#E8AE3C', brass.url)}" stroke="${ink}" stroke-width="7"/>`);
-  if (lvl >= 3) d += `<polygon points="${cx},${cy - R} ${cx + 37},${cy - 64} ${cx},${cy}" fill="#fff" opacity=".22"/><polygon points="${cx - 114},${cy - 66} ${cx - 64},${cy} ${cx},${cy}" fill="#fff" opacity=".12"/>`;
-  d += `<circle cx="${cx}" cy="${cy}" r="64" fill="${lvl < 2 ? PAPER : space.url}" stroke="${ink}" stroke-width="7"/>`;
-  if (lvl >= 2){ d += `<circle cx="${cx}" cy="${cy}" r="55" fill="none" stroke="#F5D27A" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"/>`;
-    const R2 = rng(7); for (let i = 0; i < 14; i++){ const a = R2() * 6.28, rr = 20 + R2() * 30; d += `<circle cx="${(cx + rr * Math.cos(a)).toFixed(1)}" cy="${(cy + rr * Math.sin(a)).toFixed(1)}" r="${(R2() * 1.6 + .6).toFixed(1)}" fill="#fff" opacity=".8"/>`; } }
-  const cl = uid('c');
-  d += `<g transform="rotate(-18 ${cx} ${cy})"><ellipse cx="${cx}" cy="${cy}" rx="70" ry="16" fill="none" stroke="${lvl < 2 ? ink : '#FFB45A'}" stroke-width="${lvl < 2 ? 4 : 7}"/></g>`;
-  d += `<circle cx="${cx}" cy="${cy}" r="31" fill="${pick(lvl, '#4FA8FF', planet.url)}" stroke="${ink}" stroke-width="5"/>`;
-  if (lvl >= 3) d += `<ellipse cx="${cx - 10}" cy="${cy - 12}" rx="10" ry="6" fill="#fff" opacity=".45" transform="rotate(-30 ${cx - 10} ${cy - 12})"/>`;
-  d += `<defs><clipPath id="${cl}"><rect x="${cx - 90}" y="${cy}" width="180" height="40"/></clipPath></defs>
-        <g transform="rotate(-18 ${cx} ${cy})"><ellipse cx="${cx}" cy="${cy}" rx="70" ry="16" fill="none" stroke="${lvl < 2 ? ink : '#FFB45A'}" stroke-width="${lvl < 2 ? 4 : 7}" clip-path="url(#${cl})"/></g>`;
-  return d;
+
+/* --- pixel font --- */
+const GLYPH = { B: ['11110','10001','10001','11110','10001','10001','11110'], Y: ['10001','10001','01010','00100','00100','00100','00100'],
+  T: ['11111','00100','00100','00100','00100','00100','00100'], E: ['11111','10000','10000','11110','10000','10000','11111'],
+  O: ['01110','10001','10001','10001','10001','10001','01110'], U: ['10001','10001','10001','10001','10001','10001','01110'],
+  N: ['10001','11001','10101','10011','10001','10001','10001'], D: ['11110','10001','10001','10001','10001','10001','11110'] };
+function pixelCells(word){ // bold: dilate each glyph one column right
+  const cells = []; [...word].forEach((ch, i) => GLYPH[ch].forEach((row, r) => { for (let c = 0; c < 6; c++){ const on = row[c] === '1' || (c > 0 && row[c - 1] === '1'); if (on) cells.push([i * 7 + c, r]); } }));
+  return cells;
+}
+function pixelWord(word, x0, y0, c, ramp, flat, lvl){
+  const cells = pixelCells(word), set = new Set(cells.map(([a, b]) => a + ',' + b)); let s = '';
+  const R = (x, y, w, h, f) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`;
+  if (lvl < 2) return cells.map(([a, b]) => `<rect x="${x0 + a * c}" y="${y0 + b * c}" width="${c}" height="${c}" fill="${PAPER}" stroke="${INK}" stroke-width="1.5"/>`).join('');
+  if (lvl >= 3) cells.forEach(([a, b]) => s += R(x0 + (a + 1) * c - 4, y0 + (b + 1) * c - 4, c + 8, c + 8, '#12051c'));
+  cells.forEach(([a, b]) => s += R(x0 + a * c - 4, y0 + b * c - 4, c + 8, c + 8, '#12051c'));
+  if (lvl >= 3) cells.forEach(([a, b]) => s += R(x0 + (a + 1) * c, y0 + (b + 1) * c, c, c, '#3B1559'));
+  cells.forEach(([a, b]) => s += R(x0 + a * c, y0 + b * c, c, c, lvl < 3 ? flat : ramp[b]));
+  if (lvl >= 3) cells.forEach(([a, b]) => { if (!set.has(a + ',' + (b - 1))) s += R(x0 + a * c, y0 + b * c, c, 4, '#fff" opacity=".55'); });
+  return s;
+}
+function bitmap(rows, x0, y0, c, colors){ let s = ''; rows.forEach((row, r) => [...row].forEach((ch, k) => { if (ch !== '.') s += `<rect x="${x0 + k * c}" y="${y0 + r * c}" width="${c}" height="${c}" fill="${colors[ch]}"/>`; })); return s; }
+const HEART = ['.kk.kk.', 'krrkrrk', 'krwrrrk', 'krrrrrk', '.krrrk.', '..krk..', '...k...'];
+const COIN = ['.kkkk.', 'kyyyyk', 'kywyyk', 'kywyok', 'kyyyok', 'kyyook', '.kkkk.'];
+
+/* --- ensō --- */
+function enso(lvl, cx = 250, cy = 240, r = 165, col = '#D3263A'){
+  const c = lvl < 2 ? INK : col; let s = '', f = '';
+  if (lvl >= 3){ const rf = rough(9, .05); s += `<defs>${rf.def}</defs>`; f = ` filter="${rf.url}"`; }
+  s += `<g fill="none" stroke="${c}" stroke-linecap="round"${f}>
+    <path d="${arcPath(cx, cy, r, 125, 395)}" stroke-width="${lvl < 2 ? 14 : 34}"/>
+    <path d="${arcPath(cx, cy, r - 6, 130, 420)}" stroke-width="${lvl < 2 ? 0 : 20}"/>
+    <path d="${arcPath(cx, cy, r + 4, 140, 432)}" stroke-width="${lvl < 2 ? 0 : 9}"/></g>`;
+  if (lvl >= 3){ let d = ''; for (let k = 0; k < 7; k++) d += `<path d="${arcPath(cx, cy, r - 14 + k * 4.5, 170 + k * 9, 300 + k * 14)}"/>`; s += `<g fill="none" stroke="#0e1424" stroke-width="1.6" opacity=".55">${d}</g>`; }
+  return s;
+}
+
+/* --- 70s striped sun with ring --- */
+const SEVENTIES = ['#FFD23F', '#FF9F1C', '#FF5E3A', '#D7263D', '#7A1E5C'];
+function stripedSun(lvl, cx = 190, cy = 230, r = 130, trail = true){
+  const cl = uid('c'), back = uid('c'), front = uid('c'); let s = '';
+  s += `<defs><clipPath id="${cl}"><circle cx="${cx}" cy="${cy}" r="${r}"/></clipPath>
+    <clipPath id="${back}"><rect x="${cx - 300}" y="${cy - 100}" width="600" height="100"/></clipPath><clipPath id="${front}"><rect x="${cx - 300}" y="${cy}" width="600" height="100"/></clipPath></defs>`;
+  const ring = clip => `<g transform="rotate(-15 ${cx} ${cy})"><ellipse cx="${cx}" cy="${cy}" rx="${r * 1.48}" ry="${r * .3}" fill="none" stroke="${lvl < 2 ? INK : '#FFF1D6'}" stroke-width="${lvl < 2 ? 3 : r * .075}" clip-path="url(#${clip})"/></g>`;
+  s += ring(back);
+  const bandH = r * .32, gap = r * .06, top = cy - r + gap;
+  let bands = '', trails = '';
+  for (let i = 0; i < 5; i++){ const y = top + i * (bandH + gap * 1.1);
+    const col = lvl < 2 ? 'none' : SEVENTIES[i], st = lvl < 2 ? `stroke="${INK}" stroke-width="2"` : '';
+    bands += `<rect x="${cx - r}" y="${y.toFixed(1)}" width="${r * 2}" height="${bandH.toFixed(1)}" fill="${col}" ${st}/>`;
+    if (trail) trails += `<rect x="${cx}" y="${y.toFixed(1)}" width="${560 - i * 40}" height="${bandH.toFixed(1)}" rx="${(bandH / 2).toFixed(1)}" fill="${col}" ${st}/>`; }
+  s += trails + `<g clip-path="url(#${cl})"><circle cx="${cx}" cy="${cy}" r="${r}" fill="${lvl < 2 ? PAPER : '#2A1250'}"/>${bands}</g>`;
+  if (lvl < 2) s += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${INK}" stroke-width="3"/>`;
+  if (lvl >= 3){ const p = uid('p'); s += `<defs><pattern id="${p}" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2" fill="#2A1250" opacity=".45"/></pattern></defs><g clip-path="url(#${cl})"><rect x="${cx - r}" y="${cy + r * .25}" width="${r * 2}" height="${r}" fill="url(#${p})"/></g>`; }
+  s += ring(front);
+  return s;
 }
 
 /* ============ LOGOS ============ */
@@ -333,76 +401,129 @@ const LOGOS = {
     if (lvl >= 4){ const R = rng(3); for (let i = 0; i < 22; i++) s += `<circle cx="${(120 + R() * 560).toFixed(0)}" cy="${(20 + R() * 300).toFixed(0)}" r="${(R() * 3 + 1.2).toFixed(1)}" fill="${R() > .5 ? '#FFB23A' : '#FFE36A'}" opacity="${(.5 + R() * .5).toFixed(2)}"/>`; }
     return `<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">${s}</svg>`;
   },
-  volt(lvl = 4){
-    const ink = '#03040a'; let s = '';
-    const skew = 'translate(400 190) skewX(-12) translate(-400 -190)';
-    const plate = grad([[0, '#1a2140'], [1, '#070a16']]);
-    s += `<defs>${plate.def}</defs><g transform="${skew}">`;
-    if (lvl >= 2){ const R = rng(11); for (let i = 0; i < 9; i++){ const y = 112 + i * 18, l = 30 + R() * 70, c = i % 2 ? '#FF2E88' : '#00E5FF';
-      s += `<line x1="${86 - l}" y1="${y}" x2="86" y2="${y}" stroke="${c}" stroke-width="6" stroke-linecap="round" opacity="${(.5 + R() * .5).toFixed(2)}"/><line x1="714" y1="${y + 6}" x2="${714 + l * .7}" y2="${y + 6}" stroke="${c}" stroke-width="6" stroke-linecap="round" opacity="${(.4 + R() * .5).toFixed(2)}"/>`; } }
-    if (lvl >= 4){ const f = blur(12); s += `<defs>${f.def}</defs><rect x="96" y="104" width="608" height="166" rx="16" fill="none" stroke="#00E5FF" stroke-width="10" filter="${f.url}"/>`; }
-    s += `<rect x="96" y="104" width="608" height="166" rx="16" fill="${pick(lvl, '#0f1430', plate.url)}" stroke="${lvl < 2 ? ink : '#00E5FF'}" stroke-width="${lvl < 2 ? 6 : 5}"/>`;
-    if (lvl >= 2) s += `<rect x="96" y="104" width="608" height="166" rx="16" fill="none" stroke="${ink}" stroke-width="2"/>`;
-    s += `</g>`;
-    s += LT({ t: 'VOLT', x: 252, y: 236, size: 122, w: 292, font: 'Orbitron', weight: 900, lvl, ink, tf: skew, glow: '#00E5FF', glowSize: 9, glowW: 16,
-      layers: [['shadow', ink, 26, 0, 10], ['out', ink, 22], ['rim', '#00E5FF', 8]],
-      faceFlat: '#D7E6F2', face: [[0, '#FFFFFF'], [.47, '#AFC3D6'], [.5, '#2A3A4C'], [.62, '#5E7A93'], [1, '#D6F0FF']] });
-    s += LT({ t: 'RUSH', x: 580, y: 236, size: 122, w: 288, font: 'Orbitron', weight: 900, lvl, ink, tf: skew, glow: '#FF2E88', glowSize: 9, glowW: 16,
-      layers: [['shadow', ink, 26, 0, 10], ['out', ink, 22], ['rim', '#FF2E88', 8]],
-      faceFlat: '#FF4FA0', face: [[0, '#FFE1F0'], [.47, '#FF6FB0'], [.5, '#C2005F'], [1, '#FF9A3C']] });
-    s += voltBolt(lvl);
-    s += `<g transform="${skew}"><text x="400" y="326" text-anchor="middle" font-family="Orbitron" font-weight="700" font-size="20" letter-spacing="12" fill="${lvl < 2 ? ink : '#8CF6FF'}">NITRO STREET RACING</text>
-          <path d="M112 312 l14 8 l-14 8 M134 312 l14 8 l-14 8 M688 312 l-14 8 l14 8 M666 312 l-14 8 l14 8" fill="none" stroke="${lvl < 2 ? ink : '#FF2E88'}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>`;
-    return `<svg viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg">${s}</svg>`;
+
+  volt(lvl = 4){ // NEON SIGN
+    let s = '';
+    const board = rgrad([[0, '#2a1630'], [1, '#0c0b12']], .5, .5, .7);
+    s += `<defs>${board.def}</defs>`;
+    s += `<path d="M640 372 C 660 400 700 396 720 420" fill="none" stroke="${lvl < 2 ? INK : '#1d1a24'}" stroke-width="5"/>`;
+    s += `<rect x="40" y="36" width="720" height="336" rx="28" fill="${lvl < 2 ? PAPER : (lvl < 3 ? '#15131c' : board.url)}" stroke="${lvl < 2 ? INK : '#2b2836'}" stroke-width="5"/>`;
+    [[70, 66], [730, 66], [70, 342], [730, 342]].forEach(([x, y]) => s += `<circle cx="${x}" cy="${y}" r="8" fill="${lvl < 2 ? PAPER : '#55525f'}" stroke="${lvl < 2 ? INK : '#1d1a24'}" stroke-width="3"/><line x1="${x - 4}" y1="${y}" x2="${x + 4}" y2="${y}" stroke="${lvl < 2 ? INK : '#1d1a24'}" stroke-width="2"/>`);
+    if (lvl >= 4){ const g1 = rgrad([[0, '#00E5FF', .32], [1, '#00E5FF', 0]]), g2 = rgrad([[0, '#FF2E88', .35], [1, '#FF2E88', 0]]);
+      s += `<defs>${g1.def}${g2.def}</defs><ellipse cx="430" cy="150" rx="330" ry="120" fill="${g1.url}"/><ellipse cx="470" cy="300" rx="300" ry="110" fill="${g2.url}"/>`; }
+    s += tube(`<text x="430" y="104" text-anchor="middle" font-family="Orbitron" font-weight="700" font-size="22" letter-spacing="9">NITRO · STREET · RACING</text>`, '#FFD400', lvl, 2.2);
+    s += tube(BOLT, '#FFD400', lvl, 7);
+    s += tube(`<text x="440" y="236" text-anchor="middle" font-family="Orbitron" font-weight="900" font-size="146" textLength="500" lengthAdjust="spacingAndGlyphs">VOLT</text>`, '#00E5FF', lvl, 4.5);
+    s += `<g${lvl >= 4 ? ' class="flick"' : ''}>` + tube(`<text x="470" y="338" text-anchor="middle" font-family="Yellowtail" font-size="150" transform="rotate(-5 470 300)">Rush</text><path d="M300 352 Q470 330 660 340" />`, '#FF2E88', lvl, 4.5) + `</g>`;
+    return `<svg viewBox="0 0 800 430" xmlns="http://www.w3.org/2000/svg">${s}</svg>`;
   },
-  bloop(lvl = 4){
+  bloop(lvl = 4){ // DIE-CUT STICKER
     const ink = '#1B1446'; let s = '';
-    if (lvl >= 4){ const R = rng(5); for (let i = 0; i < 14; i++){ const x = 110 + R() * 580, y = 40 + R() * 300, r = 5 + R() * 14;
-      s += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(1)}" fill="#fff" fill-opacity=".25" stroke="#fff" stroke-width="2.5" opacity=".9"/><circle cx="${(x - r * .35).toFixed(0)}" cy="${(y - r * .35).toFixed(0)}" r="${(r * .22).toFixed(1)}" fill="#fff"/>`; } }
-    s += bloopMascot(lvl);
-    const L = [['B', 214, -7, 0, '#FF5D73', '#FFC2CC'], ['L', 304, 5, -10, '#FFB000', '#FFE7A1'], ['O', 396, -4, 6, '#2ED47A', '#B8F7D2'], ['O', 497, 6, -8, '#3BA9FF', '#C4E6FF'], ['P', 592, -6, 4, '#A66BFF', '#E2D1FF']];
-    L.forEach(([ch, x, r, dy, c, light]) => {
-      s += LT({ t: ch, x, y: 332 + dy, size: 140, font: "'Titan One'", lvl, ink, inkW: 10, tf: `rotate(${r} ${x} ${300 + dy})`,
-        layers: [['shadow', ink, 34, 0, 12], ['out', ink, 28], ['rim', '#FFFFFF', 13]],
-        faceFlat: c, face: [[0, light], [.55, c], [1, shade(c)]], shine: .5, shineOp: .38 });
-    });
-    const wave = grad([[0, '#4CB8FF'], [1, '#1C5FD6']]);
-    s += `<defs>${wave.def}</defs><g transform="rotate(-3 400 410)">
-      <rect x="244" y="370" width="312" height="88" rx="30" fill="${ink}" transform="translate(0 9)"/>
-      <rect x="244" y="370" width="312" height="88" rx="30" fill="${pick(lvl, '#2F86F0', wave.url)}" stroke="${ink}" stroke-width="8"/>
-      ${lvl >= 2 ? `<path d="M266 392 q18 -13 36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".85"/>` : ''}
-      ${LT({ t: 'BAY', x: 400, y: 446, size: 62, w: 150, font: "'Titan One'", lvl, ink, layers: [['out', ink, 14]], faceFlat: '#fff', face: [[0, '#FFFFFF'], [1, '#D7ECFF']] })}</g>`;
-    return `<svg viewBox="0 0 800 490" xmlns="http://www.w3.org/2000/svg">${s}</svg>`;
+    const circle = `<circle cx="300" cy="262" r="205"/>`;
+    const banner = `<path d="M30 384 Q165 338 300 384 T570 384 V476 Q435 522 300 476 T30 476 Z"/>`;
+    s += `<g transform="rotate(-6 300 300)">`;
+    if (lvl >= 4){ const f = blur(10); s += `<defs>${f.def}</defs><g transform="translate(8 14)" fill="#000" stroke="#000" stroke-width="44" stroke-linejoin="round" opacity=".35" filter="${f.url}">${circle}${banner}</g>`; }
+    if (lvl >= 2) s += `<g fill="#fff" stroke="#fff" stroke-width="44" stroke-linejoin="round">${circle}${banner}</g>`;
+    const cl = uid('c'); let wedges = '';
+    for (let k = 0; k < 16; k++){ const a0 = k * 22.5, a1 = a0 + 11.25, p = a => `${(300 + 320 * Math.cos(a * Math.PI / 180)).toFixed(1)},${(262 + 320 * Math.sin(a * Math.PI / 180)).toFixed(1)}`; wedges += `<polygon points="300,262 ${p(a0)} ${p(a1)}"/>`; }
+    const sea = grad([[0, '#4CB8FF'], [1, '#1C5FD6']]);
+    s += `<defs>${sea.def}<clipPath id="${cl}">${circle}</clipPath></defs><g clip-path="url(#${cl})">
+      <rect width="600" height="600" fill="${lvl < 2 ? PAPER : '#FFD84D'}"/>${lvl >= 2 ? `<g fill="#FFC21A">${wedges}</g>` : ''}
+      <path d="M80 330 Q140 305 200 330 T320 330 T440 330 T560 330 V600 H80Z" fill="${lvl < 2 ? PAPER : (lvl < 3 ? '#2F86F0' : sea.url)}" stroke="${ink}" stroke-width="${lvl < 2 ? 4 : 0}"/>
+      ${lvl >= 3 ? `<path d="M80 350 Q140 330 200 350 T320 350 T440 350 T560 350" fill="none" stroke="#fff" stroke-width="5" opacity=".7"/>` : ''}</g>`;
+    s += `<g fill="none" stroke="${ink}" stroke-width="8">${circle}</g>`;
+    const top = uid('ap'); s += `<defs><path id="${top}" d="${arcPath(300, 262, 172, 200, 340)}"/></defs>`;
+    s += `<text font-family="'Titan One'" font-size="27" letter-spacing="3" fill="${ink}"><textPath href="#${top}" startOffset="50%" text-anchor="middle">★ BUBBLE PUZZLE ★</textPath></text>`;
+    s += `<g transform="translate(300 226) scale(1.05) translate(-400 -112)">${bloopMascot(lvl)}</g>`;
+    if (lvl >= 3){ const R = rng(9); for (let i = 0; i < 7; i++){ const x = 150 + R() * 300, y = 120 + R() * 180; if (Math.abs(x - 300) < 80) continue; s += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(5 + R() * 8).toFixed(1)}" fill="#fff" fill-opacity=".35" stroke="#fff" stroke-width="2.5"/>`; } }
+    const bn = grad([[0, '#FF8197'], [1, '#E23B5A']]);
+    s += `<defs>${bn.def}</defs><g fill="${lvl < 2 ? PAPER : (lvl < 3 ? '#FF5D73' : bn.url)}" stroke="${ink}" stroke-width="8" stroke-linejoin="round">${banner}</g>`;
+    const wp = uid('wp'); s += `<defs><path id="${wp}" d="M60 455 Q180 412 300 455 T540 455"/></defs>`;
+    const words = `<textPath href="#${wp}" startOffset="50%" text-anchor="middle">BLOOP BAY</textPath>`;
+    s += `<text font-family="'Titan One'" font-size="76" letter-spacing="2" fill="${ink}" stroke="${ink}" stroke-width="16" stroke-linejoin="round" ${lvl >= 3 ? 'transform="translate(0 6)"' : ''}>${words}</text>`;
+    s += `<text font-family="'Titan One'" font-size="76" letter-spacing="2"><textPath href="#${wp}" startOffset="50%" text-anchor="middle"><tspan fill="${lvl < 2 ? PAPER : '#fff'}">BLOOP </tspan><tspan fill="${lvl < 2 ? PAPER : '#FFE066'}">BAY</tspan></textPath></text>`;
+    if (lvl >= 4){ const sh = uid('c'); s += `<defs><clipPath id="${sh}">${circle}</clipPath></defs><g clip-path="url(#${sh})"><polygon points="140,40 200,40 60,420 0,420" fill="#fff" opacity=".22"/></g>`; }
+    s += `</g>`;
+    return `<svg viewBox="0 0 600 580" xmlns="http://www.w3.org/2000/svg">${s}</svg>`;
   },
-  hollow(lvl = 4){
-    const ink = '#050806'; let s = ''; const th = uid('th');
-    s += `<defs><marker id="${th}" viewBox="0 0 10 10" refX="5" refY="10" markerWidth="2.4" markerHeight="2.4" orient="auto"><path d="M2 10 L5 0 L8 10Z" fill="${ink}"/></marker></defs>`;
-    s += hollowMoon(lvl);
-    if (lvl >= 4){ [[300, 92, 1], [520, 70, .8], [560, 118, .6]].forEach(([x, y, k]) => s += `<path transform="translate(${x} ${y}) scale(${k * 1.4})" d="M0 0 Q6 -8 12 -2 Q14 -10 16 -2 Q18 -10 20 -2 Q26 -8 32 0 Q24 -2 16 6 Q8 -2 0 0Z" fill="${ink}"/>`); }
-    s += vine([[70, 360], [90, 230], [200, 160], [300, 190]], lvl < 2 ? ink : '#16241a', lvl, th);
-    s += vine([[730, 360], [710, 230], [600, 160], [500, 190]], lvl < 2 ? ink : '#16241a', lvl, th);
-    s += vine([[110, 300], [160, 250], [210, 262], [240, 240]], lvl < 2 ? ink : '#16241a', lvl, th);
-    s += vine([[690, 300], [640, 250], [590, 262], [560, 240]], lvl < 2 ? ink : '#16241a', lvl, th);
-    s += LT({ t: 'HOLLOWMIRE', x: 400, y: 332, size: 132, w: 650, font: "'Pirata One'", lvl, ink, glow: '#9BE36B', glowSize: 12, glowW: 18,
-      layers: [['shadow', ink, 24, 0, 10], ['out', ink, 18], ['rim', '#3c5a3a', 8]],
-      faceFlat: '#C9D8B4', face: [[0, '#F3F8E4'], [.5, '#AFC596'], [1, '#4E6B47']], shine: .5, shineOp: .22 });
-    if (lvl >= 2) [[238, 22], [322, 34], [468, 26], [566, 38]].forEach(([x, h]) => s += `<path d="M${x - 8} 326 Q${x - 8} ${330 + h * .7} ${x} ${334 + h} Q${x + 8} ${330 + h * .7} ${x + 8} 326 Z" fill="${lvl < 3 ? '#8FAE7A' : '#6E8E5E'}" stroke="${ink}" stroke-width="4"/><circle cx="${x}" cy="${348 + h}" r="5" fill="${lvl < 3 ? '#8FAE7A' : '#6E8E5E'}" stroke="${ink}" stroke-width="3"/>`);
-    s += `<text x="400" y="420" text-anchor="middle" font-family="Cinzel" font-weight="700" font-size="19" letter-spacing="6" fill="${lvl < 2 ? ink : '#C8D8B4'}">— A ROGUELITE OF THE DROWNED —</text>`;
+  hollow(lvl = 4){ // ENGRAVED TAROT CARD
+    const L = lvl < 2 ? INK : '#E6DDC2', G = lvl >= 3 ? '#CDA94E' : L, BG = lvl < 2 ? PAPER : '#0E1210'; let s = '';
+    s += `<rect x="12" y="12" width="376" height="616" rx="20" fill="${BG}" stroke="${L}" stroke-width="2.5"/>`;
+    s += `<rect x="28" y="28" width="344" height="584" rx="10" fill="none" stroke="${G}" stroke-width="1.6"/><rect x="35" y="35" width="330" height="570" rx="6" fill="none" stroke="${L}" stroke-width=".8"/>`;
+    [[35, 35], [365, 35], [35, 605], [365, 605]].forEach(([x, y]) => s += `<path d="M${x} ${y - 9} L${x + 9} ${y} L${x} ${y + 9} L${x - 9} ${y} Z" fill="${BG}" stroke="${G}" stroke-width="1.6"/>`);
+    s += `<text x="200" y="70" text-anchor="middle" font-family="Cinzel" font-weight="700" font-size="17" letter-spacing="7" fill="${G}">XIII</text>`;
+    const ph = [0, .45, 1, .45, 0]; ph.forEach((k, i) => { const x = 140 + i * 30, m = uid('m');
+      s += `<circle cx="${x}" cy="96" r="8" fill="none" stroke="${L}" stroke-width="1.2"/>`;
+      if (k){ s += `<defs><mask id="${m}"><circle cx="${x}" cy="96" r="8" fill="#fff"/>${k < 1 ? `<circle cx="${x + (i < 2 ? 6 : -6)}" cy="96" r="8" fill="#000"/>` : ''}</mask></defs><circle cx="${x}" cy="96" r="8" fill="${L}" mask="url(#${m})"/>`; } });
+    let rays = ''; for (let k = 0; k < 72; k++){ const a = k * 5 * Math.PI / 180, r1 = 112, r2 = k % 2 ? 122 : 134; rays += `<line x1="${(200 + r1 * Math.cos(a)).toFixed(1)}" y1="${(250 + r1 * Math.sin(a)).toFixed(1)}" x2="${(200 + r2 * Math.cos(a)).toFixed(1)}" y2="${(250 + r2 * Math.sin(a)).toFixed(1)}"/>`; }
+    s += `<g stroke="${L}" stroke-width=".9">${rays}</g><circle cx="200" cy="250" r="104" fill="none" stroke="${G}" stroke-width="1.6"/><circle cx="200" cy="250" r="98" fill="none" stroke="${L}" stroke-width=".6"/>`;
+    if (lvl >= 4){ const R = rng(6); for (let i = 0; i < 26; i++){ const x = 50 + R() * 300, y = 120 + R() * 220; if (Math.hypot(x - 200, y - 250) < 140) continue; s += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(R() * 1.1 + .4).toFixed(1)}" fill="${L}"/>`; } }
+    s += tarotTower(L, G, BG, lvl);
+    const wc = uid('c'); let water = ''; const R2 = rng(12);
+    for (let y = 368; y < 452; y += 8){ const d = `${(8 + R2() * 30).toFixed(0)} ${(4 + R2() * 10).toFixed(0)}`; water += `<path d="M44 ${y} Q122 ${y - 4} 200 ${y} T356 ${y}" stroke-dasharray="${d}"/>`; }
+    s += `<defs><clipPath id="${wc}"><rect x="40" y="362" width="320" height="96"/></clipPath></defs><g fill="none" stroke="${L}" stroke-width="1.1">${water}</g>`;
+    s += `<g clip-path="url(#${wc})" opacity=".35" transform="translate(0 722) scale(1 -1)"><g stroke-dasharray="6 5">${tarotTower(L, G, 'none', 2)}</g></g>`;
+    s += `<line x1="40" y1="362" x2="360" y2="362" stroke="${L}" stroke-width="1.6"/>`;
+    if (lvl >= 4){ const f = blur(12); s += `<defs>${f.def}</defs><ellipse cx="200" cy="372" rx="170" ry="16" fill="#C8DDB0" opacity=".25" filter="${f.url}"/>`; }
+    s += `<rect x="46" y="478" width="308" height="70" fill="${BG}" stroke="${G}" stroke-width="1.6"/><rect x="52" y="484" width="296" height="58" fill="none" stroke="${L}" stroke-width=".7"/>`;
+    s += `<text x="200" y="526" text-anchor="middle" font-family="Cinzel" font-weight="900" font-size="34" textLength="268" lengthAdjust="spacingAndGlyphs" fill="${L}">HOLLOWMIRE</text>`;
+    s += `<text x="200" y="584" text-anchor="middle" font-family="Cinzel" font-weight="700" font-size="12" letter-spacing="5" fill="${G}">✦ THE DROWNED KINGDOM ✦</text>`;
+    return `<svg viewBox="0 0 400 640" xmlns="http://www.w3.org/2000/svg">${s}</svg>`;
+  },
+  byte(lvl = 4){ // PIXEL ART ARCADE
+    let s = ''; const c = 16;
+    const warm = ['#FFF27A', '#FFE14D', '#FFC12E', '#FF9A1F', '#FF6B1A', '#F2421B', '#C9241B'];
+    const cool = ['#D4FFFF', '#8CF5FF', '#4FE3FF', '#2BC0FF', '#2794FF', '#2A63E8', '#2A3DC0'];
+    s += pixelWord('BYTE', 164, 74, c, warm, '#FFC12E', lvl);
+    s += pixelWord('BOUND', 108, 214, c, cool, '#2BC0FF', lvl);
+    const colors = lvl < 2 ? { k: INK, r: PAPER, w: PAPER, y: PAPER, o: PAPER } : { k: '#12051c', r: '#FF3B5C', w: '#FFD1DA', y: '#FFD23F', o: '#E08A00' };
+    s += [0, 1, 2].map(i => bitmap(HEART, 560 + i * 50, 22, 6, colors)).join('') + bitmap(COIN, 90, 92, 8, colors);
+    s += `<text x="40" y="44" font-family="'Press Start 2P'" font-size="14" fill="${lvl < 2 ? INK : '#FF3B5C'}">1UP <tspan fill="${lvl < 2 ? INK : '#fff'}">004096</tspan></text>`;
+    s += `<text x="380" y="398" text-anchor="middle" font-family="'Press Start 2P'" font-size="18" fill="${lvl < 2 ? INK : '#fff'}"${lvl >= 4 ? ' class="blink"' : ''}>PRESS START</text>`;
+    if (lvl >= 4){
+      [[650, 160], [70, 300], [690, 330]].forEach(([x, y]) => s += `<g fill="#fff"><rect x="${x}" y="${y - 12}" width="4" height="28"/><rect x="${x - 12}" y="${y}" width="28" height="4"/></g>`); }
+    return `<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg">${s}</svg>`;
+  },
+  ronin(lvl = 4){ // INK BRUSH + SEAL
+    let s = ''; const bone = lvl < 2 ? PAPER : '#EFE7D4';
+    s += enso(lvl);
+    s += `<g fill="none" stroke="${lvl < 2 ? INK : bone}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="${lvl < 2 ? 1 : .95}">
+      <path d="M118 330 C126 262 176 198 246 192 C306 188 344 228 330 266 C320 294 286 296 280 274 C276 258 292 250 302 258"/>
+      <path d="M246 192 c10 -14 26 -16 34 -8 M282 198 c12 -10 28 -8 34 2 M312 218 c12 -6 24 -2 28 8" stroke-width="4"/>
+      <path d="M200 330 C214 298 246 282 282 290"/>
+      <path d="M120 338 H380 M150 356 H350 M185 374 H315"/></g>`;
+    if (lvl >= 2) s += `<g fill="${bone}"><circle cx="352" cy="214" r="4"/><circle cx="360" cy="234" r="3"/><circle cx="296" cy="176" r="3.5"/></g>`;
+    s += `<path d="M100 400 Q262 262 428 92 L434 99 Q270 270 110 408 Z" fill="${lvl < 2 ? PAPER : '#D9DEE4'}" stroke="${INK}" stroke-width="2.5"/>`;
+    if (lvl >= 3) s += `<path d="M104 402 Q264 266 430 95" fill="none" stroke="#fff" stroke-width="1.6"/>`;
+    s += `<ellipse cx="128" cy="380" rx="16" ry="7" transform="rotate(-42 128 380)" fill="${lvl < 2 ? PAPER : '#B88A2E'}" stroke="${INK}" stroke-width="2.5"/>`;
+    s += `<line x1="122" y1="386" x2="72" y2="432" stroke="${INK}" stroke-width="12" stroke-linecap="round"/>`;
+    if (lvl >= 2) s += `<line x1="118" y1="390" x2="76" y2="428" stroke="#D3263A" stroke-width="5" stroke-dasharray="5 6"/>`;
+    s += `<text x="252" y="506" text-anchor="middle" font-family="Shojumaru" font-size="104" textLength="370" lengthAdjust="spacingAndGlyphs" fill="${INK}" ${lvl < 2 ? '' : 'transform="translate(5 7)"'}>RONIN</text>`;
+    s += `<text x="252" y="506" text-anchor="middle" font-family="Shojumaru" font-size="104" textLength="370" lengthAdjust="spacingAndGlyphs" fill="${bone}" ${lvl < 2 ? `stroke="${INK}" stroke-width="3"` : ''}>RONIN</text>`;
+    s += `<text x="220" y="566" text-anchor="middle" font-family="Shojumaru" font-size="34" letter-spacing="16" fill="${lvl < 2 ? INK : '#D3263A'}">TIDE</text>`;
+    s += `<path d="M70 554 H150 M290 554 H310" stroke="${lvl < 2 ? INK : '#D3263A'}" stroke-width="3"/>`;
+    let seal = `<rect x="350" y="524" width="66" height="66" rx="8" fill="${lvl < 2 ? PAPER : '#D3263A'}" stroke="${lvl < 2 ? INK : 'none'}" stroke-width="3"/>
+      <rect x="356" y="530" width="54" height="54" rx="4" fill="none" stroke="${lvl < 2 ? INK : '#F7E6D8'}" stroke-width="2"/>
+      <text x="383" y="553" text-anchor="middle" font-family="serif" font-weight="700" font-size="21" fill="${lvl < 2 ? INK : '#F7E6D8'}">浪</text><text x="383" y="577" text-anchor="middle" font-family="serif" font-weight="700" font-size="21" fill="${lvl < 2 ? INK : '#F7E6D8'}">人</text>`;
+    if (lvl >= 3){ const rf = rough(3, .2); s += `<defs>${rf.def}</defs>`; seal = `<g filter="${rf.url}">${seal}</g>`; }
+    s += `<g transform="rotate(-6 383 557)">${seal}</g>`;
+    if (lvl >= 4){ const R = rng(17); for (let i = 0; i < 26; i++){ const a = (400 + R() * 50) * Math.PI / 180, rr = 150 + R() * 70; s += `<circle cx="${(250 + rr * Math.cos(a)).toFixed(1)}" cy="${(240 + rr * Math.sin(a)).toFixed(1)}" r="${(R() * 4 + .8).toFixed(1)}" fill="#D3263A" opacity="${(.5 + R() * .5).toFixed(2)}"/>`; } }
+    return `<svg viewBox="0 0 500 610" xmlns="http://www.w3.org/2000/svg">${s}</svg>`;
+  },
+  orbital(lvl = 4){ // 70s PAPERBACK
+    let s = ''; const cream = lvl < 2 ? PAPER : '#FFF1D6';
+    s += stripedSun(lvl);
+    const word = (attrs, t, path) => {
+      const inner = path ? `<textPath href="#${path}" startOffset="50%" text-anchor="middle">${t}</textPath>` : t;
+      let o = '';
+      if (lvl >= 3){ o += `<text ${attrs} fill="#2A1250" transform="translate(12 12)">${inner}</text><text ${attrs} fill="#FF5E3A" transform="translate(6 6)">${inner}</text>`; }
+      o += `<text ${attrs} fill="${cream}" ${lvl < 2 ? `stroke="${INK}" stroke-width="2.5"` : ''}>${inner}</text>`; return o; };
+    s += word(`x="535" y="196" text-anchor="middle" font-family="Shrikhand" font-size="94" textLength="440" lengthAdjust="spacingAndGlyphs"`, 'Orbital');
+    const p = uid('op'); s += `<defs><path id="${p}" d="M290 362 Q530 300 780 336"/></defs>`;
+    s += word(`font-family="Shrikhand" font-size="118"`, 'Outlaws', p);
+    s += `<text x="540" y="424" text-anchor="middle" font-family="Righteous" font-size="20" letter-spacing="7" fill="${lvl < 2 ? INK : '#FFD23F'}">★ A SPACE WESTERN ★</text>`;
+    if (lvl >= 4) s += sparkle(380, 60, 14, '#FFF1D6') + sparkle(740, 120, 10, '#FFD23F') + sparkle(60, 400, 11, '#FFF1D6') + sparkle(330, 420, 7, '#FF9F1C');
     return `<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">${s}</svg>`;
-  },
-  orbital(lvl = 4){
-    const ink = '#1a0d1f'; let s = '';
-    if (lvl >= 4){ const g = rgrad([[0, '#6A4CFF', .5], [1, '#6A4CFF', 0]], .5, .35, .5); s += `<defs>${g.def}</defs><ellipse cx="400" cy="200" rx="320" ry="220" fill="${g.url}"/>`; }
-    s += orbitalBadge(lvl);
-    const rb = grad([[0, '#E0483A'], [1, '#8E1F1A']]); s += `<defs>${rb.def}</defs>`;
-    s += ribbon(232, 568, 252, 50, lvl < 3 ? '#C0392B' : rb.url, ink, lvl);
-    s += `<text x="400" y="290" text-anchor="middle" font-family="Rye" font-size="40" textLength="270" lengthAdjust="spacingAndGlyphs" fill="${lvl < 2 ? ink : '#FFF1D0'}">ORBITAL</text>`;
-    s += LT({ t: 'OUTLAWS', x: 400, y: 432, size: 118, w: 650, font: 'Bungee', lvl, ink, glow: '#3FE0FF', glowSize: 10, glowW: 14,
-      layers: [['shadow', ink, 30, 0, 12], ['out', ink, 24], ['rim', '#3FE0FF', 10], ['rim', ink, 4]],
-      faceFlat: '#FF9A3C', face: [[0, '#FFE8BC'], [.45, '#FFA246'], [.55, '#B4471C'], [1, '#FFC07A']], shine: .42 });
-    s += `<text x="400" y="486" text-anchor="middle" font-family="Rye" font-size="20" letter-spacing="4" fill="${lvl < 2 ? ink : '#FFE3B0'}">★ WANTED ACROSS THE GALAXY ★</text>`;
-    if (lvl >= 4) s += sparkle(170, 90, 16, '#fff') + sparkle(640, 70, 12, '#FFE3B0') + sparkle(690, 230, 9, '#9BF0FF') + sparkle(120, 260, 10, '#9BF0FF');
-    return `<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">${s}</svg>`;
   }
 };
 
@@ -410,17 +531,20 @@ const LOGOS = {
 const ICONS = {
   ember(){ const bg = rgrad([[0, '#8a2210'], [1, '#1f0504']], .5, .45, .7);
     return `<svg viewBox="0 0 100 100"><defs>${bg.def}</defs><rect width="100" height="100" fill="${bg.url}"/><g transform="translate(-42 4) scale(.23)">${emberEmblem(4)}</g></svg>`; },
-  volt(){ const bg = grad([[0, '#1b0b3a'], [1, '#05040f']]); let l = '';
-    for (let i = 0; i < 6; i++) l += `<line x1="6" y1="${30 + i * 8}" x2="${18 + (i * 7) % 16}" y2="${30 + i * 8}" stroke="${i % 2 ? '#FF2E88' : '#00E5FF'}" stroke-width="2.5" stroke-linecap="round"/>`;
-    return `<svg viewBox="0 0 100 100"><defs>${bg.def}</defs><rect width="100" height="100" fill="${bg.url}"/>${l}<g transform="translate(-122 -10) scale(.42)">${voltBolt(4)}</g></svg>`; },
+
+  volt(){ return `<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#120d18"/><g stroke="#0a070d" stroke-width="1">${[...Array(8)].map((_, r) => `<line x1="0" y1="${r * 13}" x2="100" y2="${r * 13}"/>`).join('')}</g>
+    ${tube('<circle cx="50" cy="50" r="38"/>', '#FF2E88', 4, 3.5)}<g transform="translate(8.6 -14.8) scale(.36)">${tube(BOLT, '#FFD400', 4, 9)}</g></svg>`; },
   bloop(){ const bg = grad([[0, '#FFE066'], [1, '#FF9F1C']]);
     return `<svg viewBox="0 0 100 100"><defs>${bg.def}</defs><rect width="100" height="100" fill="${bg.url}"/><circle cx="20" cy="22" r="6" fill="#fff" opacity=".5"/><circle cx="82" cy="78" r="9" fill="#fff" opacity=".35"/><g transform="translate(-118 8) scale(.42)">${bloopMascot(4)}</g></svg>`; },
-  hollow(){ const bg = grad([[0, '#1d3326'], [1, '#070d0a']]);
-    return `<svg viewBox="0 0 100 100"><defs>${bg.def}</defs><rect width="100" height="100" fill="${bg.url}"/>${hollowMoon(4, 30, 50, 44)}
-      ${LT({ t: 'H', x: 50, y: 80, size: 62, font: "'Pirata One'", lvl: 4, ink: '#050806', glow: '#9BE36B', glowSize: 4, glowW: 6, layers: [['shadow', '#050806', 8, 0, 3], ['out', '#050806', 6], ['rim', '#3c5a3a', 2.5]], faceFlat: '#C9D8B4', face: [[0, '#F3F8E4'], [1, '#4E6B47']] })}</svg>`; },
-  orbital(){ const bg = rgrad([[0, '#2a1b6e'], [1, '#08061a']]); let st = ''; const R = rng(2);
-    for (let i = 0; i < 26; i++) st += `<circle cx="${(R() * 100).toFixed(1)}" cy="${(R() * 100).toFixed(1)}" r="${(R() * .8 + .3).toFixed(2)}" fill="#fff"/>`;
-    return `<svg viewBox="0 0 100 100"><defs>${bg.def}</defs><rect width="100" height="100" fill="${bg.url}"/>${st}<g transform="translate(-81 -5.5) scale(.33)">${orbitalBadge(4)}</g></svg>`; }
+
+  hollow(){ return `<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#0E1210"/><rect x="6" y="6" width="88" height="88" rx="8" fill="none" stroke="#CDA94E" stroke-width="1.4"/>
+    <circle cx="50" cy="55" r="31" fill="none" stroke="#CDA94E" stroke-width="1"/><g transform="translate(-10 -18) scale(.3)">${tarotTower('#E6DDC2', '#CDA94E', '#0E1210', 4)}</g>
+    <g stroke="#E6DDC2" stroke-width=".9"><line x1="14" y1="90.5" x2="86" y2="90.5"/><line x1="22" y1="93" x2="78" y2="93" stroke-dasharray="6 3"/></g></svg>`; },
+  byte(){ let sl = ''; for (let y = 0; y < 100; y += 3) sl += `<rect y="${y}" width="100" height="1"/>`;
+    return `<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#1a0b2e"/><g transform="translate(17 14)">${pixelWord('B', 0, 0, 9.5, ['#FFF27A', '#FFE14D', '#FFC12E', '#FF9A1F', '#FF6B1A', '#F2421B', '#C9241B'], '', 3)}</g><g fill="#000" opacity=".2">${sl}</g></svg>`; },
+  ronin(){ return `<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#121a2e"/><g transform="translate(-15 -12.4) scale(.26)">${enso(4)}<path d="M100 400 Q262 262 428 92 L434 99 Q270 270 110 408 Z" fill="#D9DEE4" stroke="#141016" stroke-width="3"/><line x1="122" y1="386" x2="72" y2="432" stroke="#141016" stroke-width="14" stroke-linecap="round"/></g>
+    <rect x="62" y="64" width="24" height="24" rx="4" fill="#D3263A" transform="rotate(-6 74 76)"/><text x="74" y="82" text-anchor="middle" font-family="serif" font-weight="700" font-size="15" fill="#F7E6D8" transform="rotate(-6 74 76)">浪</text></svg>`; },
+  orbital(){ return `<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#2A1250"/>${stripedSun(4, 50, 50, 30, false)}${sparkle(20, 20, 6, '#FFF1D6')}${sparkle(82, 80, 4, '#FFD23F')}</svg>`; }
 };
 
 /* ============ SCENES (backgrounds) ============ */
@@ -432,6 +556,7 @@ function tree(R, x, y, len, ang, w, depth){
   for (let i = 0; i < n; i++) s += tree(R, x2, y2, len * (.62 + R() * .18), ang + (R() - .5) * 1.3, w * .66, depth - 1);
   return s;
 }
+
 const SCENES = {
   ember(){ const R = rng(21); const bg = rgrad([[0, '#9a2a0c'], [.45, '#3a0a06'], [1, '#0d0304']], .5, .55, .75);
     let s = `<defs>${bg.def}</defs><rect width="1200" height="600" fill="${bg.url}"/>`;
@@ -440,17 +565,12 @@ const SCENES = {
     s += `<path d="M0 520 L150 450 L300 510 L420 460 L600 520 L760 450 L900 510 L1060 455 L1200 500 V600 H0Z" fill="#120302"/>`;
     for (let i = 0; i < 70; i++) s += `<circle cx="${(R() * 1200).toFixed(0)}" cy="${(R() * 560).toFixed(0)}" r="${(R() * 2.6 + .6).toFixed(1)}" fill="${R() > .5 ? '#FFB23A' : '#FF6A1A'}" opacity="${(R() * .8 + .2).toFixed(2)}"/>`;
     return s; },
-  volt(){ const R = rng(8); const sky = grad([[0, '#12062e'], [.55, '#4a1068'], [1, '#ff4d8d']]); const sun = grad([[0, '#FFE45E'], [1, '#FF3D8B']]); const m = uid('m');
-    let s = `<defs>${sky.def}${sun.def}<mask id="${m}"><rect width="1200" height="600" fill="#fff"/>${[0,1,2,3,4,5].map(i => `<rect x="0" y="${300 + i * 15}" width="1200" height="${3 + i * 1.6}" fill="#000"/>`).join('')}</mask></defs>
-      <rect width="1200" height="600" fill="${sky.url}"/><circle cx="600" cy="330" r="160" fill="${sun.url}" mask="url(#${m})"/>`;
-    for (let i = 0; i < 40; i++) s += `<circle cx="${(R() * 1200).toFixed(0)}" cy="${(R() * 220).toFixed(0)}" r="${(R() * 1.3 + .3).toFixed(1)}" fill="#fff" opacity=".7"/>`;
-    let x = 0; while (x < 1200){ const w = 30 + R() * 60, h = 40 + R() * 150; s += `<rect x="${x.toFixed(0)}" y="${(395 - h).toFixed(0)}" width="${w.toFixed(0)}" height="${h.toFixed(0)}" fill="#14072a"/>`;
-      for (let k = 0; k < 4; k++) if (R() > .45) s += `<rect x="${(x + 6 + R() * (w - 14)).toFixed(0)}" y="${(400 - h + 10 + R() * (h - 20)).toFixed(0)}" width="4" height="4" fill="${R() > .5 ? '#00E5FF' : '#FF2E88'}" opacity=".8"/>`;
-      x += w + 2; }
-    s += `<rect y="395" width="1200" height="205" fill="#0a0418"/>`;
-    for (let i = 0; i < 9; i++){ const y = 395 + Math.pow(i / 8, 2) * 205; s += `<line x1="0" y1="${y}" x2="1200" y2="${y}" stroke="#FF2E88" stroke-width="2" opacity=".7"/>`; }
-    for (let i = -12; i <= 12; i++) s += `<line x1="600" y1="395" x2="${600 + i * 130}" y2="600" stroke="#FF2E88" stroke-width="2" opacity=".55"/>`;
-    return s; },
+
+  volt(){ const R = rng(8); const p = uid('p'); const v = rgrad([[0, '#000', 0], [1, '#000', .75]], .5, .45, .75);
+    let s = `<defs><pattern id="${p}" width="80" height="40" patternUnits="userSpaceOnUse"><rect width="80" height="40" fill="#2a1820"/><g fill="#3a222b"><rect x="2" y="2" width="76" height="16" rx="2"/><rect x="-38" y="22" width="76" height="16" rx="2"/><rect x="42" y="22" width="76" height="16" rx="2"/></g></pattern>${v.def}</defs>
+      <rect width="1200" height="600" fill="url(#${p})"/><rect y="470" width="1200" height="130" fill="#0b0810"/>`;
+    for (let i = 0; i < 18; i++) s += `<rect x="${(R() * 1200).toFixed(0)}" y="${(480 + R() * 110).toFixed(0)}" width="${(40 + R() * 160).toFixed(0)}" height="2" fill="${R() > .5 ? '#FF2E88' : '#00E5FF'}" opacity="${(.15 + R() * .35).toFixed(2)}"/>`;
+    return s + `<rect width="1200" height="600" fill="${v.url}"/>`; },
   bloop(){ const R = rng(4); const sky = grad([[0, '#6ED0FF'], [1, '#D2F4FF']]); const sea = grad([[0, '#2E9BF0'], [1, '#1546B8']]);
     let s = `<defs>${sky.def}${sea.def}</defs><rect width="1200" height="600" fill="${sky.url}"/><circle cx="1010" cy="110" r="70" fill="#FFE066"/><circle cx="1010" cy="110" r="95" fill="#FFE066" opacity=".25"/>`;
     [[180, 120, 1], [420, 70, .7], [760, 150, .9]].forEach(([x, y, k]) => s += `<g transform="translate(${x} ${y}) scale(${k})" fill="#fff"><ellipse cx="0" cy="0" rx="70" ry="26"/><ellipse cx="-30" cy="-16" rx="34" ry="28"/><ellipse cx="22" cy="-22" rx="40" ry="34"/></g>`);
@@ -458,67 +578,93 @@ const SCENES = {
     s += `<path d="M0 470 Q100 440 200 470 T400 470 T600 470 T800 470 T1000 470 T1200 470 V600 H0Z" fill="#1546B8" opacity=".6"/>`;
     for (let i = 0; i < 26; i++){ const x = R() * 1200, y = 430 + R() * 160, r = 3 + R() * 10; s += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(1)}" fill="none" stroke="#fff" stroke-width="2" opacity=".6"/>`; }
     return s; },
-  hollow(){ const R = rng(13); const sky = grad([[0, '#0a1410'], [.6, '#1b3124'], [1, '#08100c']]); const f = blur(24);
-    let s = `<defs>${sky.def}${f.def}</defs><rect width="1200" height="600" fill="${sky.url}"/>`;
-    s += `<circle cx="600" cy="230" r="230" fill="#CFE8B0" opacity=".12" filter="${f.url}"/>`;
-    for (let i = 0; i < 50; i++) s += `<circle cx="${(R() * 1200).toFixed(0)}" cy="${(R() * 300).toFixed(0)}" r="${(R() * 1.2 + .3).toFixed(1)}" fill="#dfe9cf" opacity=".5"/>`;
-    s += `<g stroke="#030604" stroke-linecap="round">${tree(R, 90, 600, 150, -Math.PI / 2 + .1, 22, 6)}${tree(R, 1110, 600, 160, -Math.PI / 2 - .12, 24, 6)}${tree(R, 260, 600, 90, -Math.PI / 2, 12, 5)}${tree(R, 960, 600, 100, -Math.PI / 2, 13, 5)}</g>`;
-    s += `<rect y="500" width="1200" height="100" fill="#040806"/>`;
-    for (let i = 0; i < 5; i++) s += `<ellipse cx="${(R() * 1200).toFixed(0)}" cy="${(470 + R() * 90).toFixed(0)}" rx="${(220 + R() * 200).toFixed(0)}" ry="34" fill="#9fbf8c" opacity=".12" filter="${f.url}"/>`;
+
+  hollow(){ const R = rng(19); const bg = rgrad([[0, '#2c1a34'], [1, '#08060b']], .5, .45, .75); const f = blur(30);
+    let s = `<defs>${bg.def}${f.def}</defs><rect width="1200" height="600" fill="${bg.url}"/>`;
+    [[170, 380], [1030, 400]].forEach(([x, y]) => s += `<circle cx="${x}" cy="${y}" r="120" fill="#FF9A3C" opacity=".22" filter="${f.url}"/><rect x="${x - 14}" y="${y}" width="28" height="200" rx="4" fill="#E9DFC6" opacity=".85"/><path d="M${x} ${y - 30} Q${x + 10} ${y - 12} ${x} ${y - 2} Q${x - 10} ${y - 12} ${x} ${y - 30}Z" fill="#FFD27A"/>`);
+    for (let i = 0; i < 90; i++) s += `<circle cx="${(R() * 1200).toFixed(0)}" cy="${(R() * 600).toFixed(0)}" r="${(R() * 1.3 + .3).toFixed(1)}" fill="#E8C66A" opacity="${(R() * .5 + .1).toFixed(2)}"/>`;
+    return s; },
+  byte(){ const R = rng(23); const sky = ['#1a0b2e', '#2b1452', '#45207a', '#6b2f99', '#a0429e', '#e0608f'];
+    let s = sky.map((c, i) => `<rect y="${i * 66}" width="1200" height="67" fill="${c}"/>`).join('');
+    for (let i = 0; i < 50; i++) s += `<rect x="${Math.floor(R() * 300) * 4}" y="${Math.floor(R() * 50) * 4}" width="4" height="4" fill="#fff" opacity="${(R() * .6 + .3).toFixed(2)}"/>`;
+    s += `<rect x="1060" y="60" width="80" height="80" fill="#FFE97A"/><rect x="1050" y="70" width="100" height="60" fill="#FFE97A"/>`;
+    let x = 0; while (x < 1200){ const h = 3 + Math.floor(R() * 6); s += `<rect x="${x}" y="${420 - h * 20}" width="40" height="${h * 20 + 200}" fill="#2a5d3c"/><rect x="${x}" y="${420 - h * 20}" width="40" height="8" fill="#3f8a54"/>`; x += 40; }
+    for (let gx = 0; gx < 1200; gx += 40) for (let gy = 500; gy < 600; gy += 40) s += `<rect x="${gx + 1}" y="${gy + 1}" width="38" height="38" fill="${(gx / 40 + gy / 40) % 2 ? '#a0522d' : '#8b4513'}"/>`;
+    s += `<rect y="490" width="1200" height="12" fill="#5fcf6f"/>`;
+    let sl = ''; for (let y = 0; y < 600; y += 4) sl += `<rect y="${y}" width="1200" height="1.4"/>`;
+    return s + `<g fill="#000" opacity=".16">${sl}</g>`; },
+  ronin(){ const sky = grad([[0, '#0b1020'], [1, '#26324d']]); const f = blur(26);
+    let s = `<defs>${sky.def}${f.def}</defs><rect width="1200" height="600" fill="${sky.url}"/><circle cx="880" cy="170" r="95" fill="#ECE5D3" opacity=".85"/><circle cx="880" cy="170" r="140" fill="#ECE5D3" opacity=".12" filter="${f.url}"/>`;
+    const layer = (y, amp, col, seed) => { const R = rng(seed); let d = `M0 600 L0 ${y}`; for (let x = 0; x <= 1200; x += 60) d += ` L${x} ${(y - R() * amp).toFixed(0)}`; return `<path d="${d} L1200 600 Z" fill="${col}"/>`; };
+    s += layer(380, 160, '#2f3a55', 1) + `<ellipse cx="600" cy="420" rx="700" ry="40" fill="#8a96b0" opacity=".2" filter="${f.url}"/>` + layer(450, 120, '#1d2538', 2) + layer(520, 80, '#0f1422', 3);
     return s; },
   orbital(){ const R = rng(31); const sky = grad([[0, '#07061a'], [.55, '#2a1250'], [1, '#c4562c']]); const pl = grad([[0, '#FFC27A'], [1, '#B4471C']], false);
     let s = `<defs>${sky.def}${pl.def}</defs><rect width="1200" height="600" fill="${sky.url}"/>`;
     for (let i = 0; i < 120; i++) s += `<circle cx="${(R() * 1200).toFixed(0)}" cy="${(R() * 420).toFixed(0)}" r="${(R() * 1.4 + .3).toFixed(1)}" fill="#fff" opacity="${(R() * .7 + .3).toFixed(2)}"/>`;
-    s += `<g transform="rotate(-14 960 150)"><ellipse cx="960" cy="150" rx="150" ry="30" fill="none" stroke="#FFD9A0" stroke-width="7" opacity=".6"/></g><circle cx="960" cy="150" r="80" fill="${pl.url}"/><circle cx="200" cy="110" r="24" fill="#D9D3F0" opacity=".85"/>`;
+    s += `<circle cx="200" cy="110" r="24" fill="#D9D3F0" opacity=".85"/>`;
     s += `<path d="M0 470 H90 V400 H210 V470 H330 L360 430 H470 L500 470 H700 V380 H840 V470 H1000 L1030 420 H1120 L1150 470 H1200 V600 H0Z" fill="#3a1424"/><path d="M0 520 H1200 V600 H0Z" fill="#1c0912"/>`;
     return s; }
+
 };
 const scene = k => `<svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">${SCENES[k]()}</svg>`;
 
 /* ============ DATA ============ */
 const GAMES = [
-  { k: 'ember', sample: 'EMBER', name: 'Emberclash', genre: 'Fantasy PvP battler · Mobile', tags: ['Fantasy', 'Mobile PvP', 'Crest + wordmark'],
-    brief: '<b>Brief.</b> A real-time arena battler for phones. The logo has to compete on a store page next to the biggest fantasy titles: it must feel epic, expensive and readable as a tiny thumbnail.',
-    idea: '<b>Idea.</b> A war crest: crossed swords behind a shield with an ember at its heart. The gold wordmark is carved like a forged nameplate, with a ribbon for the event subtitle that can be swapped each season.',
-    pal: [['#A81E26', 'Crest red'], ['#FFD24A', 'Forged gold'], ['#FF7A1A', 'Ember'], ['#1A0600', 'Char']], font: ['Cinzel Black', 'Cinzel', 900], bar: 'linear-gradient(90deg,#FFE36A,#FF7A1A)' },
-  { k: 'volt', sample: 'VOLT', name: 'Voltrush', genre: 'Neon street racer · PC & mobile', tags: ['Racing', 'Synthwave', 'Chrome type'],
-    brief: '<b>Brief.</b> An arcade racer set in a neon city at night. The players love synthwave, speed and customisation, and the logo should feel loud and fast even when it stands still.',
-    idea: '<b>Idea.</b> Chrome and neon split in two by a lightning bolt, all slanted forward 12° so the whole logo leans into the race. Speed lines extend from the plate, and the glow is a separate layer that can pulse in the menus.',
-    pal: [['#00E5FF', 'Volt cyan'], ['#FF2E88', 'Rush pink'], ['#FFD400', 'Bolt'], ['#0A0418', 'Night']], font: ['Orbitron Black', 'Orbitron', 900], bar: 'linear-gradient(90deg,#00E5FF,#FF2E88)' },
-  { k: 'bloop', sample: 'BLOOP', name: 'Bloop Bay', genre: 'Casual match-3 puzzle · Mobile', tags: ['Casual', 'Mascot', 'Kids 7+'],
-    brief: '<b>Brief.</b> A cheerful bubble-matching puzzle game for a wide casual audience. It needs a lovable character that can live on the app icon, in ads and on merch.',
-    idea: '<b>Idea.</b> Each letter is a different bubble colour and bounces at its own angle, as if it is floating. Bloop, the droplet mascot, sits on top and becomes the app icon on his own.',
-    pal: [['#FF5D73', 'Berry'], ['#FFB000', 'Mango'], ['#2ED47A', 'Lime'], ['#3BA9FF', 'Lagoon']], font: ['Titan One', "'Titan One'", 400], bar: 'linear-gradient(90deg,#FF5D73,#FFB000,#2ED47A,#3BA9FF)' },
-  { k: 'hollow', sample: 'Hollow', name: 'Hollowmire', genre: 'Gothic roguelite · PC / Steam', tags: ['Horror', 'Roguelite', 'Steam capsule'],
-    brief: '<b>Brief.</b> A dark, atmospheric dungeon crawler set in a drowned swamp kingdom. The logo should look good as a Steam capsule and suggest mystery, decay and something under the surface.',
-    idea: '<b>Idea.</b> Blackletter-style lettering lit by a sickly moon, wrapped in thorned vines, with the swamp dripping off the baseline. Every detail is a separate vector layer, so the drips can be animated on the title screen.',
-    pal: [['#AFC596', 'Bone moss'], ['#4E6B47', 'Mire'], ['#9BE36B', 'Wisp glow'], ['#050806', 'Deep']], font: ['Pirata One', "'Pirata One'", 400], bar: 'linear-gradient(90deg,#4E6B47,#9BE36B)' },
-  { k: 'orbital', sample: 'OUTLAWS', name: 'Orbital Outlaws', genre: 'Space-western shooter · Console & PC', tags: ['Sci-fi', 'Western', 'Badge'],
-    brief: '<b>Brief.</b> A co-op bounty-hunting shooter that mixes the Wild West with deep space. The identity needed to say both things at once without looking like a parody.',
-    idea: '<b>Idea.</b> A sheriff\'s star with a ringed planet set in its centre: frontier law in orbit. A western slab serif sits on a wanted-poster ribbon, and a cyan rim around the copper type adds the sci-fi side.',
-    pal: [['#FFA246', 'Copper'], ['#F0B744', 'Brass'], ['#3FE0FF', 'Ion'], ['#2A1250', 'Deep space']], font: ['Bungee + Rye', 'Bungee', 400], bar: 'linear-gradient(90deg,#FFA246,#3FE0FF)' }
+  { k: 'ember', style: '3D gold crest', sample: 'EMBER', name: 'Emberclash', genre: 'Fantasy PvP battler · Mobile', tags: ['Fantasy', 'Mobile PvP', '3D bevel'],
+    brief: '<b>Brief.</b> A real-time arena battler for phones. It has to compete on a store page next to the biggest fantasy titles: epic, expensive-looking, and readable as a tiny thumbnail.',
+    idea: '<b>Idea.</b> A war crest: crossed swords behind a shield with an ember at its heart. The gold wordmark is carved like a forged nameplate, and the ribbon subtitle can be swapped every season.',
+    pal: [['#A81E26', 'Crest red'], ['#FFD24A', 'Forged gold'], ['#FF7A1A', 'Ember'], ['#1A0600', 'Char']], font: ['Cinzel Black', 'Cinzel', 900], bar: 'linear-gradient(90deg,#FFE36A,#FF7A1A)',
+    steps: [['01 · Ink & silhouette', 'Shapes and letters in black and white. If it doesn\'t read here, colour won\'t save it.'], ['02 · Flat colour', 'Palette blocked in with outlines and rims.'], ['03 · Bevel & light', 'Gradients, highlights and a drop shadow give depth and a premium feel.'], ['04 · Final FX', 'Glow and embers, kept on separate layers for animation.']] },
+  { k: 'volt', style: 'Neon sign', sample: 'Rush', name: 'Voltrush', genre: 'Neon street racer · PC & mobile', tags: ['Racing', 'Neon', 'Animated'],
+    brief: '<b>Brief.</b> An arcade racer through a city that never sleeps. The audience loves late-night street culture, and the logo had to feel like a place you\'d pull up to at 3 a.m.',
+    idea: '<b>Idea.</b> Not a logo that imitates neon, but a real neon sign: every letter is a single bent glass tube with a white-hot core, screwed to a backboard on a brick wall. In the live version "Rush" flickers like a sign on its last night.',
+    pal: [['#00E5FF', 'Volt cyan'], ['#FF2E88', 'Rush pink'], ['#FFD400', 'Sodium'], ['#2A1820', 'Brick']], font: ['Orbitron + Yellowtail', 'Yellowtail', 400], bar: 'linear-gradient(90deg,#00E5FF,#FF2E88)',
+    steps: [['01 · Tube layout', 'Letters planned as bent glass tubes, the way a sign-maker would.'], ['02 · Switched off', 'Grey glass in daylight: the shapes must work unlit.'], ['03 · Switched on', 'Coloured tubes with a hot white core.'], ['04 · Glow & flicker', 'Light spills onto the board; "Rush" flickers on screen.']] },
+  { k: 'bloop', tall: true, style: 'Die-cut sticker', sample: 'BLOOP', name: 'Bloop Bay', genre: 'Casual bubble puzzle · Mobile', tags: ['Casual', 'Mascot', 'Merch-ready'],
+    brief: '<b>Brief.</b> A cheerful bubble-popping puzzle game for a wide casual audience. It needs a lovable character that works on the icon, in ads and on merchandise.',
+    idea: '<b>Idea.</b> The whole logo is a sticker you\'d want on your laptop: a sunburst badge, Bloop the droplet mascot, and the name riding a wave. The white die-cut edge means it can go straight to print.',
+    pal: [['#FF5D73', 'Berry'], ['#FFD84D', 'Sunny'], ['#3BA9FF', 'Lagoon'], ['#1B1446', 'Ink navy']], font: ['Titan One', "'Titan One'", 400], bar: 'linear-gradient(90deg,#FF5D73,#FFD84D,#3BA9FF)',
+    steps: [['01 · Line art', 'Outlines only: mascot, badge and banner must read as one shape.'], ['02 · Flat colour', 'Bright, friendly blocks of colour.'], ['03 · Shading', 'Gradients and highlights make it soft and squishy.'], ['04 · Die-cut & shine', 'White sticker edge, shadow and a gloss streak.']] },
+  { k: 'hollow', tall: true, style: 'Engraved tarot', sample: 'HOLLOW', name: 'Hollowmire', genre: 'Gothic roguelite · PC / Steam', tags: ['Horror', 'Roguelite', 'Line art'],
+    brief: '<b>Brief.</b> A slow, dark dungeon crawler set in a drowned kingdom. The game uses a deck of cursed cards, so the logo should feel like an old artefact found at the bottom of a lake.',
+    idea: '<b>Idea.</b> The logo is a tarot card, drawn entirely in fine engraved lines with no fills or gradients: a bell tower sinking into black water under a moon halo. One light is still burning in the window. Card XIII is Death.',
+    pal: [['#E6DDC2', 'Bone'], ['#CDA94E', 'Gilt'], ['#D9F28A', 'Lantern'], ['#0E1210', 'Lakebed']], font: ['Cinzel Black', 'Cinzel', 900], bar: 'linear-gradient(90deg,#CDA94E,#D9F28A)',
+    steps: [['01 · Engraving', 'Fine lines only, like an old woodcut plate.'], ['02 · Bone on black', 'Inverted onto black card for a cursed-relic feel.'], ['03 · Gilding', 'Gold leaf on the frame, halo and numerals.'], ['04 · Lantern light', 'One living light in the tower, and mist on the water.']] },
+  { k: 'byte', style: 'Pixel art', sample: 'BYTE', name: 'Bytebound', genre: 'Retro platformer · Switch & PC', tags: ['Pixel art', 'Retro', 'Arcade'],
+    brief: '<b>Brief.</b> A tough, fair 8-bit platformer for players who grew up on arcade cabinets. The logo had to look authentically retro, not like a modern font pretending to be.',
+    idea: '<b>Idea.</b> Every letter is placed pixel by pixel on a 16-px grid and shaded row by row like an 80s cabinet marquee: warm "BYTE" over cool "BOUND". Hearts, a coin, a score and a blinking PRESS START complete the attract screen.',
+    pal: [['#FFC12E', 'Byte gold'], ['#2BC0FF', 'Bound blue'], ['#FF3B5C', '1UP red'], ['#1A0B2E', 'CRT night']], font: ['Press Start 2P', "'Press Start 2P'", 400], bar: 'repeating-linear-gradient(90deg,#FFC12E 0 10px,#1a0b2e 10px 12px)',
+    steps: [['01 · Pixel grid', 'Every letter hand-placed on a grid, made bold to read at any size.'], ['02 · Flat sprites', 'Two-colour split: warm BYTE, cool BOUND.'], ['03 · Arcade shading', 'Colour ramps per row and a hard drop shadow.'], ['04 · Attract mode', 'Sparkles and a blinking PRESS START, like a cabinet waiting for a coin.']] },
+  { k: 'ronin', tall: true, style: 'Ink brush & seal', sample: 'RONIN', name: 'Ronin Tide', genre: 'Samurai action · Console', tags: ['Action', 'Brush', 'Japanese-inspired'],
+    brief: '<b>Brief.</b> A one-sword action game about a masterless samurai crossing a stormy coast. The identity needed calm, discipline and one decisive cut.',
+    idea: '<b>Idea.</b> An ensō, the Zen circle painted in one breath, is split by a katana, with a curling wave inside. The title is signed with a red hanko seal reading 浪人, "rōnin", literally "wave person".',
+    pal: [['#D3263A', 'Vermilion'], ['#EFE7D4', 'Washi'], ['#D9DEE4', 'Steel'], ['#121A2E', 'Night ink']], font: ['Shojumaru', 'Shojumaru', 400], bar: 'linear-gradient(90deg,#D3263A,#EFE7D4)',
+    steps: [['01 · Ink sketch', 'Circle, blade and wave roughed out in plain ink.'], ['02 · Colour', 'Vermilion and washi paper tones.'], ['03 · Brush texture', 'Dry-brush edges so the circle feels painted in one stroke.'], ['04 · Splatter', 'Ink splatter flicked off the end of the stroke.']] },
+  { k: 'orbital', style: '70s paperback', sample: 'Outlaws', name: 'Orbital Outlaws', genre: 'Space-western shooter · PC', tags: ['Sci-fi', 'Retro 70s', 'Flat'],
+    brief: '<b>Brief.</b> A co-op bounty-hunting shooter mixing the Wild West with deep space, with a sense of humour. It needed to stand out on a store page full of dark, gritty sci-fi.',
+    idea: '<b>Idea.</b> A deliberately flat, sunny 1970s sci-fi paperback cover: a ringed planet made of sunset stripes that streak behind fat, bouncy script, with double offset shadows and halftone dots like old print.',
+    pal: [['#FFD23F', 'Sun'], ['#FF5E3A', 'Tangerine'], ['#D7263D', 'Rust'], ['#2A1250', 'Cosmic']], font: ['Shrikhand + Righteous', 'Shrikhand', 400], bar: 'linear-gradient(90deg,#FFD23F,#FF9F1C,#FF5E3A,#D7263D)',
+    steps: [['01 · Outline', 'Planet, ring and type sketched as outlines.'], ['02 · Flat colour', 'Five sunset stripes, straight off a 70s cover.'], ['03 · Print effects', 'Double offset shadows and halftone dots.'], ['04 · Sparkle', 'Twinkling stars for the cosmic-cowboy finish.']] }
 ];
-const STEPS = [['01 · Ink & silhouette', 'Shapes and letterforms in black and white. If it doesn\'t read here, colour won\'t save it.'],
-  ['02 · Flat colour', 'Palette blocked in with outlines and rims, so it reads from across a room.'],
-  ['03 · Bevel & light', 'Gradients, highlights and a drop shadow give depth and a premium feel.'],
-  ['04 · Final FX', 'Glow, particles and atmosphere. Kept on separate layers for animation.']];
+const DARK = ['#1A0600', '#2A1820', '#1B1446', '#0E1210', '#1A0B2E', '#121A2E', '#2A1250', '#A81E26', '#D3263A', '#D7263D', '#FF5E3A'];
 
 /* ============ RENDER ============ */
 document.getElementById('cards').innerHTML = GAMES.map(g => `
-  <a class="gcard" href="#${g.k}"><div class="bg">${scene(g.k)}</div><div class="lg">${LOGOS[g.k]()}</div>
-  <div class="info"><b>${g.name}</b><small>${g.genre}</small><span>VIEW BREAKDOWN</span></div></a>`).join('');
+  <a class="gcard${g.tall ? ' tall' : ''}" href="#${g.k}"><div class="bg">${scene(g.k)}</div><div class="lg">${LOGOS[g.k]()}</div>
+  <div class="info"><em>${g.style}</em><b>${g.name}</b><small>${g.genre}</small><span>VIEW BREAKDOWN</span></div></a>`).join('') +
+  `<a class="gcard cta" href="#contact"><div><b>YOUR<br>GAME<br>HERE</b><small>A new style, made for your game</small><span>GET IN TOUCH</span></div></a>`;
 
 document.getElementById('cases').innerHTML = GAMES.map((g, i) => `
 <section class="case" id="${g.k}"><div class="wrap">
   <div class="chead reveal">
-    <div><div class="cnum">0${i + 1} / 05</div><h2 class="h">${g.name}</h2>
+    <div><div class="cnum">0${i + 1} / 07 · ${g.style.toUpperCase()}</div><h2 class="h">${g.name}</h2>
       <div class="tags"><span>${g.genre}</span>${g.tags.map(t => `<span>${t}</span>`).join('')}</div></div>
     <div><p>${g.brief}</p><p>${g.idea}</p></div>
   </div>
-  <div class="banner reveal"><div class="bg">${scene(g.k)}</div><div class="lg">${LOGOS[g.k]()}</div><div class="lbl">KEY ART · TITLE SCREEN</div></div>
+  <div class="banner reveal${g.tall ? ' tall' : ''}"><div class="bg">${scene(g.k)}</div><div class="lg">${LOGOS[g.k]()}</div><div class="lbl">KEY ART · TITLE SCREEN</div></div>
 
-  <div class="sub">Logo anatomy: how it's built</div>
-  <div class="anat reveal">${STEPS.map(([t, d], n) => `<div class="${n === 0 ? 'paper' : ''}">${LOGOS[g.k](n + 1)}<p><b>${t}</b>${d}</p></div>`).join('')}</div>
+  <div class="sub">How it's built</div>
+  <div class="anat reveal${g.tall ? ' tall' : ''}">${g.steps.map(([t, d], n) => `<div class="${n === 0 ? 'paper' : ''}">${LOGOS[g.k](n + 1)}<p><b>${t}</b>${d}</p></div>`).join('')}</div>
 
   <div class="sub">In the game &amp; on the store</div>
   <div class="apps reveal">
@@ -527,14 +673,14 @@ document.getElementById('cases').innerHTML = GAMES.map((g, i) => `
       <div class="row">${[64, 44, 29].map(s => `<div>${ICONS[g.k]().replace('<svg ', `<svg width="${s}" height="${s}" `)}${s}px</div>`).join('')}</div>
       <div class="name">${g.name}</div></div></div>
     <div class="panel"><h4>LOADING SCREEN</h4>
-      <div class="phone"><div class="screen"><div class="notch"></div><div class="bg">${scene(g.k)}</div><div class="lg">${LOGOS[g.k]()}</div>
+      <div class="phone"><div class="screen${g.tall ? ' tall' : ''}"><div class="notch"></div><div class="bg">${scene(g.k)}</div><div class="lg">${LOGOS[g.k]()}</div>
         <div class="load">LOADING…<div class="bar"><i style="background:${g.bar}"></i></div></div></div></div></div>
     <div class="panel"><h4>STORE CAPSULE · 460 × 215</h4>
-      <div class="capsule"><div class="bg">${scene(g.k)}</div><div class="lg">${LOGOS[g.k]()}</div><div class="ribbon">NEW SEASON</div></div>
+      <div class="capsule${g.tall ? ' tall' : ''}"><div class="bg">${scene(g.k)}</div><div class="lg">${LOGOS[g.k]()}</div><div class="ribbon">NEW SEASON</div></div>
       <div class="storemeta"><div><b>${g.name}</b><small>${g.genre}</small></div><div class="get">PLAY FREE</div></div>
       <div class="kit">
-        <div><h4 style="margin:18px 0 10px">PALETTE</h4><div class="sw">${g.pal.map(([h, n]) => `<div data-hex="${h}" style="background:${h};color:${['#1A0600','#0A0418','#050806','#2A1250','#4E6B47','#A81E26'].includes(h) ? '#fff' : '#111'}" title="Click to copy">${n}<br>${h}</div>`).join('')}</div></div>
-        <div><h4 style="margin:18px 0 10px">TYPE</h4><div class="font" style="font-family:${g.font[1]};font-weight:${g.font[2]}">${g.sample}<small>${g.font[0]}, customised: stretched, outlined and bevelled</small></div></div>
+        <div><h4 style="margin:18px 0 10px">PALETTE</h4><div class="sw">${g.pal.map(([h, n]) => `<div data-hex="${h}" style="background:${h};color:${DARK.includes(h) ? '#fff' : '#111'}" title="Click to copy">${n}<br>${h}</div>`).join('')}</div></div>
+        <div><h4 style="margin:18px 0 10px">TYPE</h4><div class="font" style="font-family:${g.font[1]};font-weight:${g.font[2]}">${g.sample}<small>${g.font[0]}, customised for the logo</small></div></div>
       </div>
     </div>
   </div>
@@ -543,6 +689,7 @@ document.getElementById('cases').innerHTML = GAMES.map((g, i) => `
 document.querySelectorAll('.sw div').forEach(d => d.onclick = () => { navigator.clipboard?.writeText(d.dataset.hex); const t = d.innerHTML; d.innerHTML = 'Copied!'; setTimeout(() => d.innerHTML = t, 900); });
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .08 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
 </script>
 </body>
 </html>
