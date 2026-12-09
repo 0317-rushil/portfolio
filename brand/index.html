@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rushil Yendluri — Logo &amp; Brand Identity</title>
+<meta name="description" content="Logo and brand identity work for app products: four identity systems, from concept to app icon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#121212; --paper:#F4F1EA; --mute:#6B675F; --line:#DCD6CA;
+    --serif:"Instrument Serif", Georgia, serif; --sans:"Inter", system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:20;background:rgba(244,241,234,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .sig{font:400 22px var(--serif)}
+  .sig i{color:var(--mute)}
+  nav ul{display:flex;gap:26px;list-style:none;font-size:14px}
+  nav a{text-decoration:none;color:var(--mute)}
+  nav a:hover{color:var(--ink)}
+
+  /* hero */
+  .hero{padding:96px 0 64px}
+  .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+  .hero h1{font:400 clamp(48px,8vw,104px)/.95 var(--serif);letter-spacing:-.02em;margin:18px 0 26px;max-width:12ch}
+  .hero h1 em{color:var(--mute)}
+  .hero p{max-width:560px;font-size:18px;color:#3b3934}
+  .hero-marks{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:64px}
+  .hero-marks a{aspect-ratio:1;border-radius:22%;display:grid;place-items:center;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .hero-marks a:hover{transform:translateY(-6px) rotate(-2deg)}
+  .hero-marks svg{width:58%;height:58%}
+
+  /* case study */
+  .case{padding:110px 0;border-top:1px solid var(--line)}
+  .case-head{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:end;margin-bottom:48px}
+  .num{font:400 15px var(--serif);color:var(--mute)}
+  .case h2{font:400 clamp(44px,6vw,76px)/1 var(--serif);letter-spacing:-.01em;margin:6px 0 10px}
+  .tags{display:flex;gap:8px;flex-wrap:wrap}
+  .tags span{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:4px 12px;color:var(--mute)}
+  .brief{color:#3b3934;font-size:17px}
+  .brief b{font-weight:600;color:var(--ink)}
+
+  .stage{border-radius:28px;min-height:440px;display:grid;place-items:center;position:relative;overflow:hidden}
+  .lockup{display:flex;align-items:center;gap:22px}
+  .lockup svg{width:120px;height:120px}
+  .lockup .word{font-size:96px;line-height:1}
+  .stage-tools{position:absolute;top:18px;right:18px;display:flex;gap:6px}
+  .stage-tools button{font:500 12px var(--sans);border:0;border-radius:99px;padding:7px 14px;cursor:pointer;background:rgba(255,255,255,.16);color:inherit;backdrop-filter:blur(6px)}
+  .stage-tools button.on{background:rgba(255,255,255,.9);color:#111}
+  .stage-label{position:absolute;left:22px;bottom:18px;font-size:12px;opacity:.6;letter-spacing:.08em;text-transform:uppercase}
+
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+  .grid3{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:20px;margin-top:20px}
+  .panel{background:#fff;border-radius:22px;padding:28px;position:relative;overflow:hidden}
+  .panel h4{font:600 11px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-bottom:18px}
+
+  .construct{display:grid;place-items:center;aspect-ratio:1;max-height:360px;margin:0 auto}
+  .construct svg{width:100%;height:100%}
+  .rationale p{color:#3b3934;margin-bottom:12px;font-size:15px}
+  .rationale p b{color:var(--ink)}
+
+  .swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .sw{border-radius:14px;aspect-ratio:.8;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;font-size:11px;line-height:1.35;cursor:pointer;transition:transform .2s}
+  .sw:hover{transform:translateY(-3px)}
+  .sw b{font-size:12px;font-weight:600}
+  .sw.copied::after{content:"Copied";position:absolute}
+  .type-spec .big{font-size:64px;line-height:1}
+  .type-spec .meta{color:var(--mute);font-size:13px;margin:8px 0 14px}
+  .type-spec .alpha{font-size:19px;word-break:break-all;line-height:1.4}
+
+  .scale{display:flex;align-items:flex-end;gap:22px;flex-wrap:wrap}
+  .scale div{text-align:center;font-size:11px;color:var(--mute)}
+  .scale svg{display:block;margin:0 auto 8px}
+  .variants{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+  .variants div{border-radius:14px;aspect-ratio:1.3;display:grid;place-items:center}
+  .variants svg{width:44%;height:44%}
+
+  /* applications */
+  .apps{display:grid;grid-template-columns:.9fr 1.1fr 1fr;gap:20px;margin-top:20px}
+  .phone{width:220px;height:440px;border-radius:38px;margin:0 auto;padding:10px;background:#111;box-shadow:0 30px 60px -20px rgba(0,0,0,.35)}
+  .screen{width:100%;height:100%;border-radius:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;position:relative;overflow:hidden}
+  .screen::before{content:"";position:absolute;top:10px;left:50%;transform:translateX(-50%);width:70px;height:20px;border-radius:99px;background:#111}
+  .screen svg{width:78px;height:78px}
+  .screen .word{font-size:30px}
+  .screen small{position:absolute;bottom:22px;font-size:10px;opacity:.6;letter-spacing:.12em;text-transform:uppercase}
+  .home{position:relative;border-radius:22px;padding:26px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-content:center;min-height:100%;background:linear-gradient(160deg,#c9ccd6,#8e95a8)}
+  .home .ic{aspect-ratio:1;border-radius:23%;background:rgba(255,255,255,.35)}
+  .home .ic.me{display:grid;place-items:center;box-shadow:0 8px 18px rgba(0,0,0,.18)}
+  .home .ic.me svg{width:62%;height:62%}
+  .home .lbl{grid-column:span 1;font-size:10px;text-align:center;color:#fff;margin-top:-10px}
+  .cards{display:grid;place-items:center;min-height:100%;position:relative;perspective:900px}
+  .card{width:250px;aspect-ratio:1.75;border-radius:10px;position:absolute;box-shadow:0 18px 40px -14px rgba(0,0,0,.35);padding:20px;display:flex;flex-direction:column;justify-content:space-between;font-size:10px}
+  .card.back{transform:translate(18px,-46px) rotate(-7deg);display:grid;place-items:start end}
+  .card.back svg{width:54px;height:54px}
+  .card.front{transform:translate(-14px,38px) rotate(4deg)}
+  .card.front .word{font-size:24px}
+
+  /* process + contact */
+  .process{padding:110px 0;border-top:1px solid var(--line)}
+  .process h2,.contact h2{font:400 clamp(40px,5vw,64px)/1 var(--serif);margin:10px 0 40px}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+  .step{background:#fff;border-radius:22px;padding:26px}
+  .step::before{counter-increment:s;content:"0" counter(s);font:400 30px var(--serif);color:var(--mute);display:block;margin-bottom:10px}
+  .step h3{font:600 17px var(--sans);margin-bottom:8px}
+  .step p{font-size:14px;color:#4a4740}
+  .step span{display:block;margin-top:14px;font-size:12px;color:var(--mute)}
+  .deliver{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+  .deliver span{background:#fff;border-radius:99px;padding:8px 16px;font-size:13px}
+  .contact{padding:110px 0 80px;background:var(--ink);color:var(--paper)}
+  .contact .eyebrow{color:#9c978d}
+  .contact p{max-width:520px;color:#c9c4b9;font-size:17px}
+  .contact a.btn{display:inline-block;margin-top:30px;background:var(--paper);color:var(--ink);text-decoration:none;padding:16px 28px;border-radius:99px;font-weight:600}
+  footer{margin-top:80px;font-size:12px;color:#8a857b}
+
+  /* construction overlay */
+  .guides{opacity:0;transition:opacity .4s}
+  .show-grid .guides{opacity:1}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:900px){
+    nav ul{display:none}
+    .case-head,.grid2,.grid3,.apps{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .hero-marks{grid-template-columns:repeat(2,1fr)}
+    .lockup svg{width:72px;height:72px}.lockup .word{font-size:56px}
+    .stage{min-height:320px}
+    .apps .panel{min-height:380px}
+  }
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <div class="sig">Rushil Yendluri <i>— identity</i></div>
+  <ul>
+    <li><a href="#velo">Velo</a></li><li><a href="#nook">Nook</a></li>
+    <li><a href="#lumo">Lumo</a></li><li><a href="#mercato">Mercato</a></li>
+    <li><a href="#process">Process</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Logo &amp; brand identity · for apps</div>
+  <h1>Marks that work at <em>16 pixels</em> and on a billboard.</h1>
+  <p>I design logos for digital products: one idea per mark, built on a grid, tested at app-icon size, and delivered as a full system. Below are four identity concepts for European app brands, each shown from first idea to the finished home screen.</p>
+  <div class="hero-marks" id="heroMarks"></div>
+</div></header>
+
+<main id="cases"></main>
+
+<section class="process" id="process"><div class="wrap">
+  <div class="eyebrow">How I work</div>
+  <h2>From brief to files in about two weeks.</h2>
+  <div class="steps">
+    <div class="step"><h3>Brief &amp; research</h3><p>A short call or questionnaire about your audience, your competitors and the words your brand should feel like. I map the category so the logo stands out from it.</p><span>Days 1–2</span></div>
+    <div class="step"><h3>Concepts</h3><p>Three distinct directions, not three versions of one idea. Each is shown as an app icon, a splash screen and a wordmark so you judge it in context.</p><span>Days 3–6</span></div>
+    <div class="step"><h3>Refinement</h3><p>We pick one and refine it: geometry, optical balance, colour contrast (WCAG checked), and legibility from 16px up. Two revision rounds included.</p><span>Days 7–11</span></div>
+    <div class="step"><h3>Delivery</h3><p>A complete, organised file pack and a one-page brand guide, so your developers and marketers use the logo correctly from day one.</p><span>Days 12–14</span></div>
+  </div>
+  <div class="deliver">
+    <span>SVG · PDF · PNG</span><span>iOS &amp; Android app-icon set</span><span>Favicon</span><span>Light / dark / mono versions</span><span>HEX · RGB · CMYK palette</span><span>Font pairing</span><span>1-page brand guide</span><span>Full ownership transferred</span>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="eyebrow">Available for new projects</div>
+  <h2>Have an app that needs a face?</h2>
+  <p>Tell me what it does and who it's for. I'll reply within 24 hours with how I'd approach it.</p>
+  <a class="btn" href="mailto:0317rushil@gmail.com?subject=Logo%20project">0317rushil@gmail.com</a>
+  <footer>The four brands shown are self-initiated concepts created to demonstrate process. © 2026 Rushil Yendluri.</footer>
+</div></section>
+
+<script>
+let uid = 0;
+const id = p => p + (++uid);
+
+/* ---------- marks (100×100 grid) ---------- */
+const MARKS = {
+  // Velo: a bike fork holding a wheel; the fork is also the V
+  velo: (c, a, bg) => `
+    <circle cx="50" cy="64" r="17" fill="none" stroke="${a}" stroke-width="8"/>
+    <path d="M22 20 L50 64 L78 20" fill="none" stroke="${c}" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="50" cy="64" r="5.5" fill="${c}"/>`,
+  // Nook: an arched doorway / lowercase n, with a bookmark ribbon hanging inside
+  nook: (c, a, bg) => `
+    <path d="M28 84 V50 A22 22 0 0 1 72 50 V84" fill="none" stroke="${c}" stroke-width="12"/>
+    <path d="M44 34 H56 V70 L50 63.5 L44 70 Z" fill="${a}"/>`,
+  // Lumo: a crescent that sinks below the horizon lines, with one star
+  lumo: (c, a, bg) => { const m = id('lm'); return `
+    <defs><mask id="${m}"><rect width="100" height="100" fill="#fff"/><circle cx="63" cy="38" r="25" fill="#000"/>
+      <rect x="0" y="60" width="100" height="3.5" fill="#000"/><rect x="0" y="69" width="100" height="3.5" fill="#000"/></mask></defs>
+    <circle cx="48" cy="52" r="30" fill="${c}" mask="url(#${m})"/>
+    <circle cx="70" cy="30" r="4.2" fill="${a}"/>`; },
+  // Mercato: a lowercase m under a striped, scalloped market awning
+  mercato: (c, a) => { const m = id('mm'); let s='';
+    for (let k=0;k<7;k++) s += `<rect x="${15+k*10}" y="0" width="10" height="40" fill="${k%2?a:c}"/>`;
+    let sc='M15 12 H85 V22'; for (let k=0;k<7;k++){ const x=85-k*10; sc+=` Q${x-5} 32 ${x-10} 22`; } sc+=' Z';
+    return `
+    <defs><mask id="${m}"><path d="${sc}" fill="#fff"/></mask></defs>
+    <g mask="url(#${m})">${s}</g>
+    <path d="${sc}" fill="none" stroke="${c}" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M24 86 V52 A13 13 0 0 1 50 52 V86 M50 52 A13 13 0 0 1 76 52 V86" fill="none" stroke="${c}" stroke-width="12" stroke-linejoin="round"/>`; }
+};
+
+/* construction guides per mark */
+const GUIDES = {
+  velo: `<circle cx="50" cy="64" r="17"/><circle cx="50" cy="64" r="30"/><line x1="22" y1="20" x2="50" y2="64"/><line x1="78" y1="20" x2="50" y2="64"/><line x1="0" y1="20" x2="100" y2="20"/><line x1="50" y1="0" x2="50" y2="100"/><line x1="0" y1="64" x2="100" y2="64"/>`,
+  nook: `<circle cx="50" cy="50" r="22"/><circle cx="50" cy="50" r="28"/><circle cx="50" cy="50" r="16"/><line x1="0" y1="50" x2="100" y2="50"/><line x1="50" y1="0" x2="50" y2="100"/><line x1="28" y1="0" x2="28" y2="100"/><line x1="72" y1="0" x2="72" y2="100"/><line x1="0" y1="84" x2="100" y2="84"/>`,
+  lumo: `<circle cx="48" cy="52" r="30"/><circle cx="63" cy="38" r="25"/><line x1="48" y1="52" x2="63" y2="38"/><line x1="0" y1="61.75" x2="100" y2="61.75"/><line x1="0" y1="70.75" x2="100" y2="70.75"/><circle cx="70" cy="30" r="9"/>`,
+  mercato: `<circle cx="37" cy="52" r="13"/><circle cx="63" cy="52" r="13"/><line x1="0" y1="52" x2="100" y2="52"/><line x1="0" y1="86" x2="100" y2="86"/><line x1="0" y1="12" x2="100" y2="12"/><line x1="0" y1="22" x2="100" y2="22"/><line x1="15" y1="0" x2="15" y2="100"/><line x1="50" y1="0" x2="50" y2="100"/><line x1="85" y1="0" x2="85" y2="100"/>`
+};
+
+const svg = (key, c, a, size, extra='') =>
+  `<svg viewBox="0 0 100 100" ${size?`width="${size}" height="${size}"`:''} aria-hidden="true">${MARKS[key](c,a)}${extra}</svg>`;
+
+function gridOverlay(key, stroke){
+  let g = '';
+  for (let i=10;i<100;i+=10) g += `<line x1="${i}" y1="0" x2="${i}" y2="100"/><line x1="0" y1="${i}" x2="100" y2="${i}"/>`;
+  return `<g class="guides" fill="none" stroke-width=".35" stroke="${stroke}" opacity=".9">
+    <g opacity=".35">${g}</g><g stroke-dasharray="1.2 1.2">${GUIDES[key]}</g></g>`;
+}
+
+/* ---------- brands ---------- */
+const BRANDS = [
+  { key:'velo', name:'Velo', word:'velo', font:"'Space Grotesk'", weight:700, ls:'-.04em',
+    sector:'Bike sharing · Amsterdam', tags:['Mobility','App icon','Wordmark'],
+    brief:'<b>Brief.</b> A dockless e-bike app launching in Amsterdam and Rotterdam. It had to feel quick and confident, read instantly on a crowded map, and stand apart from the green-and-white look the category is full of.',
+    why:['<b>The idea.</b> Seen from the front, a bicycle fork holding a wheel forms a perfect <b>V</b>. The mark is the product and the initial at once.',
+      '<b>The build.</b> The fork meets the wheel exactly at its hub, as on a real bike. The two arms meet at 64°, wide enough that the V stays open at app-icon size.',
+      '<b>Colour.</b> Signal orange is the most visible colour on a grey city street and nearly absent in the category. Canal blue grounds it.'],
+    pal:[['Canal','#0B3C49','#F4F1EA'],['Signal','#FF5A1F','#111'],['Tram','#B8D8D0','#0B3C49'],['Brick','#F2E8DC','#0B3C49']],
+    primary:'#0B3C49', c:'#F2E8DC', a:'#FF5A1F', fg:'#F2E8DC', typeName:'Space Grotesk Bold', typeNote:'Engineered and slightly quirky; tight tracking for speed.' },
+
+  { key:'nook', name:'Nook', word:'nook', font:"'Fraunces'", weight:600, ls:'-.02em',
+    sector:'Reading & journaling · Copenhagen', tags:['Lifestyle','Symbol','Hygge'],
+    brief:'<b>Brief.</b> A slow-reading and journaling app for Scandinavian readers who want less screen noise. The brand needed warmth and calm without looking old-fashioned or like another bookstore.',
+    why:['<b>The idea.</b> A nook is a small, safe corner. The arch is both a doorway into that corner and a lowercase <b>n</b>, and a bookmark ribbon hangs inside it: a place you return to.',
+      '<b>The build.</b> One arch, one stroke weight, drawn on concentric circles. The ribbon is the arch’s inner width divided by three, so the counter stays open at 16px.',
+      '<b>Colour.</b> Ink and paper do the work. A single ribbon red is kept for the bookmark and for buttons that ask you to act.'],
+    pal:[['Ink','#1F2A44','#F5EFE4'],['Paper','#F5EFE4','#1F2A44'],['Ribbon','#D9473B','#fff'],['Moss','#6E7F5E','#fff']],
+    primary:'#F5EFE4', c:'#1F2A44', a:'#D9473B', fg:'#1F2A44', typeName:'Fraunces Semibold', typeNote:'A soft, bookish serif with modern proportions.' },
+
+  { key:'lumo', name:'Lumo', word:'lumo', font:"'Manrope'", weight:700, ls:'-.03em',
+    sector:'Sleep & wind-down · Helsinki', tags:['Wellness','Dark mode first','Symbol'],
+    brief:'<b>Brief.</b> A sleep app built around Nordic winter nights. Most of its use happens in a dark bedroom, so the identity had to be designed dark first and never glare.',
+    why:['<b>The idea.</b> A moon sinking below the horizon: the moment you stop scrolling. The two horizon cuts read as the lines of a calm breath, or water.',
+      '<b>The build.</b> Two circles in a 6:5 ratio form the crescent. The horizon cuts are equal bands, spaced so they survive at a 29px home-screen icon.',
+      '<b>Colour.</b> Midnight navy with an aurora green star, a quiet reference to Finnish skies. Contrast is kept soft (no pure white) to protect night vision.'],
+    pal:[['Midnight','#141B3A','#EEF0F7'],['Aurora','#7EE0C3','#141B3A'],['Lilac','#B9A7F5','#141B3A'],['Snow','#EEF0F7','#141B3A']],
+    primary:'#141B3A', c:'#EEF0F7', a:'#7EE0C3', fg:'#EEF0F7', typeName:'Manrope Bold', typeNote:'Rounded and geometric; friendly in low light.' },
+
+  { key:'mercato', name:'Mercato', word:'Mercato', font:"'DM Serif Display'", weight:400, ls:'-.01em',
+    sector:'Local grocery delivery · Milan', tags:['Food','Pattern system','Retail'],
+    brief:'<b>Brief.</b> An app that delivers produce from neighbourhood market stalls rather than warehouses. It needed to feel Italian, local and human, and still look like a serious tech product.',
+    why:['<b>The idea.</b> The striped awning above every market stall, cut into a lowercase <b>m</b>, with the scalloped awning edge running above it.',
+      '<b>The build.</b> Two equal arches share a centre stem. The seven awning stripes sit on a strict 10-unit grid so they also work as a packaging and bag pattern.',
+      '<b>Colour.</b> Tomato and crema from the awnings, basil for freshness, olive-oil gold for offers. Everything you would find at the stall.'],
+    pal:[['Tomato','#D6402B','#fff'],['Crema','#FBF3E4','#2F5D3A'],['Basil','#2F5D3A','#FBF3E4'],['Olio','#E9B949','#2F2410']],
+    primary:'#FBF3E4', c:'#D6402B', a:'#FFFFFF', fg:'#2F5D3A', typeName:'DM Serif Display', typeNote:'High-contrast Italianate serif; feels like hand-painted shop signs.' }
+];
+
+const word = (b, color, size) =>
+  `<span class="word" style="font-family:${b.font};font-weight:${b.weight};letter-spacing:${b.ls};color:${color};${size?`font-size:${size}px`:''}">${b.word}</span>`;
+
+/* hero tiles */
+document.getElementById('heroMarks').innerHTML = BRANDS.map(b =>
+  `<a href="#${b.key}" style="background:${b.primary};${b.primary.startsWith('#F')?'box-shadow:inset 0 0 0 1px #e2dccf':''}" aria-label="${b.name}">${svg(b.key,b.c,b.a)}</a>`).join('');
+
+/* case studies */
+document.getElementById('cases').innerHTML = BRANDS.map((b,i) => {
+  const light = b.primary.startsWith('#F');
+  const guideStroke = light ? '#3a6df0' : '#7fd3ff';
+  // mercato mark on a mercato-crema bg should keep crema stripes visible: use basil as alt when bg is crema
+  const alt = b.a;
+  return `
+  <section class="case" id="${b.key}"><div class="wrap">
+    <div class="case-head reveal">
+      <div><div class="num">0${i+1} / 04</div><h2>${b.name}</h2>
+        <div class="tags"><span>${b.sector}</span>${b.tags.map(t=>`<span>${t}</span>`).join('')}</div></div>
+      <p class="brief">${b.brief}</p>
+    </div>
+
+    <div class="stage reveal" style="background:${b.primary};color:${b.fg}" data-stage>
+      <div class="stage-tools"><button data-tog="grid">Construction</button><button data-tog="invert">Invert</button></div>
+      <div class="lockup">${svg(b.key,b.c,alt,0,gridOverlay(b.key,guideStroke))}${word(b,b.fg)}</div>
+      <div class="stage-label">Primary lockup</div>
+    </div>
+
+    <div class="grid2">
+      <div class="panel reveal show-grid"><h4>Construction</h4>
+        <div class="construct">${svg(b.key, light?'#1b1b1b':'#1b1b1b', light?'#bdbdbd':'#bdbdbd', 0, gridOverlay(b.key,'#3a6df0'))}</div></div>
+      <div class="panel rationale reveal"><h4>Rationale</h4>${b.why.map(p=>`<p>${p}</p>`).join('')}</div>
+    </div>
+
+    <div class="grid3">
+      <div class="panel reveal"><h4>Colour · click to copy</h4>
+        <div class="swatches">${b.pal.map(([n,h,t])=>`<div class="sw" data-hex="${h}" style="background:${h};color:${t};${h.startsWith('#F')?'box-shadow:inset 0 0 0 1px #e6e0d4':''}"><b>${n}</b>${h}</div>`).join('')}</div></div>
+      <div class="panel type-spec reveal"><h4>Typography</h4>
+        <div class="big" style="font-family:${b.font};font-weight:${b.weight}">Aa</div>
+        <div class="meta">${b.typeName} — ${b.typeNote}</div>
+        <div class="alpha" style="font-family:${b.font};font-weight:${b.weight}">abcdefghijklm<br>nopqrstuvwxyz<br>0123456789</div></div>
+      <div class="panel reveal"><h4>Scales down · 16 to 64 px</h4>
+        <div class="scale">${[16,24,32,48,64].map(s=>`<div>${svg(b.key,b.key==='mercato'?b.c:'#1b1b1b',b.key==='mercato'?'#fff':b.a,s)}${s}px</div>`).join('')}</div>
+        <div class="variants">
+          <div style="background:${b.pal[0][1]}">${svg(b.key,b.pal[0][2],b.key==='mercato'?b.pal[0][1]:b.pal[0][2])}</div>
+          <div style="background:#fff;box-shadow:inset 0 0 0 1px #eee">${svg(b.key,'#111',b.key==='mercato'?'#fff':'#111')}</div>
+          <div style="background:#111">${svg(b.key,'#fff',b.key==='mercato'?'#111':'#fff')}</div>
+        </div></div>
+    </div>
+
+    <div class="apps">
+      <div class="panel reveal" style="background:#ECE8DF"><h4>Splash screen</h4>
+        <div class="phone"><div class="screen" style="background:${b.primary}">${svg(b.key,b.c,alt)}${word(b,b.fg)}<small>${b.sector.split('·')[1].trim()}</small></div></div></div>
+      <div class="panel reveal" style="padding:0">
+        <div class="home"><h4 style="position:absolute;top:28px;left:28px;color:#fff;opacity:.85;font:600 11px var(--sans);letter-spacing:.16em">HOME SCREEN</h4>
+          ${Array.from({length:16},(_,k)=> k===5
+            ? `<div class="ic me" style="background:${b.primary}">${svg(b.key,b.c,alt)}</div>`
+            : `<div class="ic"></div>`).join('')}
+          <div class="lbl" style="grid-column:2">${b.name}</div>
+        </div></div>
+      <div class="panel reveal" style="background:#E7E3DA"><h4>Stationery</h4>
+        <div class="cards" style="min-height:330px">
+          <div class="card back" style="background:${b.primary};${light?'box-shadow:0 18px 40px -14px rgba(0,0,0,.35),inset 0 0 0 1px #e2dccf':''}">${svg(b.key,b.c,alt)}</div>
+          <div class="card front" style="background:#fff;color:#222">${word(b,b.key==='nook'||b.key==='mercato'?b.fg:b.primary)}
+            <div><b>Anna de Vries</b><br>Head of Product<br>hello@${b.word.toLowerCase()}.app</div></div>
+        </div></div>
+    </div>
+  </div></section>`;
+}).join('');
+
+/* home screen label fix: place under icon 6 (row 2, col 2) */
+document.querySelectorAll('.home').forEach(h => {
+  const lbl = h.querySelector('.lbl'); const icons = h.querySelectorAll('.ic');
+  icons[5].after(lbl); lbl.style.cssText += ';position:relative;grid-column:auto;display:none';
+  icons[5].title = lbl.textContent;
+});
+
+/* stage toggles */
+document.querySelectorAll('[data-stage]').forEach(st => {
+  const b = BRANDS.find(x => x.key === st.closest('.case').id);
+  st.querySelectorAll('button').forEach(btn => btn.onclick = () => {
+    btn.classList.toggle('on');
+    if (btn.dataset.tog === 'grid') st.classList.toggle('show-grid');
+    else {
+      const inv = btn.classList.contains('on');
+      const bg = inv ? b.c : b.primary, fg = inv ? b.primary : b.fg, mc = inv ? b.primary : b.c;
+      const ma = b.key==='mercato' ? (inv ? b.c : b.a) : b.a;
+      st.style.background = bg; st.style.color = fg;
+      const lock = st.querySelector('.lockup');
+            lock.innerHTML = svg(b.key, mc, ma, 0, gridOverlay(b.key, bg.startsWith('#F')||bg.startsWith('#E') ? '#3a6df0' : '#7fd3ff')) + word(b, fg);
+    }
+  });
+});
+
+/* copy hex */
+document.querySelectorAll('.sw').forEach(s => s.onclick = () => {
+  navigator.clipboard?.writeText(s.dataset.hex);
+  const b = s.querySelector('b'), t = b.textContent; b.textContent = 'Copied';
+  setTimeout(() => b.textContent = t, 900);
+});
+
+/* reveal on scroll */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
